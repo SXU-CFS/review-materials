@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 302" font-family="sans-serif" font-size="17" fill="currentColor">
+  <title>四原子的熵随全盒能量变化的五个离散点，两个原子激发时熵最大</title>
+  <g fill="none" stroke="currentColor" stroke-width="1.5">
+    <path d="M90 232V14l-5 10m5-10 5 10M90 232H631l-10-5m10 5-10 5"/>
+    <path stroke-dasharray="4 5" opacity=".4" d="M90 52.824H330V232M90 93.371H450V232M210 93.371V232"/>
+  </g>
+  <g text-anchor="end"><text x="72" y="24">S / k<tspan dy="4" font-size="13">B</tspan></text><text x="72" y="59">ln 6</text><text x="72" y="99">ln 4</text><text x="72" y="238">0</text></g>
+  <g fill="#168c87"><circle cx="90" cy="232" r="7"/><circle cx="210" cy="93.371" r="7"/><circle cx="450" cy="93.371" r="7"/><circle cx="570" cy="232" r="7"/></g>
+  <circle cx="330" cy="52.824" r="8" fill="#ce7928"/>
+  <g text-anchor="middle">
+    <text x="330" y="30" fill="#ce7928">6 种排布</text>
+    <text x="210" y="73">4 种</text><text x="450" y="73">4 种</text>
+    <text x="126" y="213">1 种</text><text x="570" y="213">1 种</text>
+    <text x="90" y="260">0</text><text x="210" y="260">ε</text><text x="330" y="260">2ε</text><text x="450" y="260">3ε</text><text x="570" y="260">4ε</text>
+    <text x="330" y="293">全盒总能量 E</text>
+  </g>
+</svg>

@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 215" font-family="sans-serif" font-size="17" text-anchor="middle" fill="currentColor">
+  <title>两种等概率制备均可读到 1010。只限定两次激发时有六种排布，固定激发位置后只有一种。</title>
+  <g font-weight="bold"><text x="88" y="25">制备条件</text><text x="334" y="25">允许的排布</text><text x="568" y="25">全盒的熵</text></g>
+  <path d="M10 39H650M10 127H650" stroke="currentColor" opacity=".3"/>
+  <text x="88" y="88">恰有两次激发</text><text x="88" y="173">只激发第 1、3 位</text>
+  <g font-family="monospace" font-size="19">
+    <g fill="#168c87" fill-opacity=".12" stroke="#168c87" stroke-width="1.5">
+      <rect x="298" y="50" width="72" height="30" rx="6"/>
+      <rect x="298" y="142" width="72" height="30" rx="6"/>
+    </g>
+    <text x="242" y="72">1100</text><text x="334" y="72" font-weight="bold">1010</text><text x="426" y="72">1001</text>
+    <text x="242" y="109">0110</text><text x="334" y="109">0101</text><text x="426" y="109">0011</text>
+    <text x="334" y="164" font-weight="bold">1010</text>
+  </g>
+  <text x="334" y="198">唯一允许的排布</text>
+  <text x="568" y="72">Ω = 6</text><text x="568" y="107">S = k<tspan dy="4" font-size="13">B</tspan><tspan dy="-4"> ln 6</tspan></text>
+  <text x="568" y="163">Ω = 1</text><text x="568" y="198">S = 0</text>
+</svg>
