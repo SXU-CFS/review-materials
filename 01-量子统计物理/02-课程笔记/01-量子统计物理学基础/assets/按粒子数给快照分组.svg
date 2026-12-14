@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 322" font-family="sans-serif" font-size="17" fill="currentColor" text-anchor="middle">
+  <title>六张快照按粒子数分组：C 为空盒，A、E 各一个粒子，B、D、F 各两个粒子</title>
+  <defs>
+    <rect id="frame" width="76" height="52" rx="6" fill="none" stroke="currentColor" stroke-width="1.5"/>
+    <circle id="dot" r="6" fill="#168c87"/>
+    <g id="a"><use href="#frame"/><use href="#dot" x="23" y="19"/><text x="38" y="74">A</text></g>
+    <g id="b"><use href="#frame"/><use href="#dot" x="19" y="34"/><use href="#dot" x="55" y="17"/><text x="38" y="74">B</text></g>
+    <g id="c"><use href="#frame"/><text x="38" y="74">C</text></g>
+    <g id="d"><use href="#frame"/><use href="#dot" x="21" y="16"/><use href="#dot" x="42" y="34"/><text x="38" y="74">D</text></g>
+    <g id="e"><use href="#frame"/><use href="#dot" x="52" y="36"/><text x="38" y="74">E</text></g>
+    <g id="f"><use href="#frame"/><use href="#dot" x="30" y="26"/><use href="#dot" x="59" y="30"/><text x="38" y="74">F</text></g>
+  </defs>
+  <text x="330" y="24">同一小盒在不同时刻的快照</text>
+  <g transform="translate(0 42)"><use href="#a" x="32"/><use href="#b" x="136"/><use href="#c" x="240"/><use href="#d" x="344"/><use href="#e" x="448"/><use href="#f" x="552"/></g>
+  <text x="330" y="155">↓　按粒子数分组　↓</text>
+  <g fill="#168c87" opacity=".12"><rect x="13" y="174" width="114" height="137" rx="12"/><rect x="137" y="174" width="204" height="137" rx="12"/><rect x="351" y="174" width="296" height="137" rx="12"/></g>
+  <g font-weight="bold"><text x="70" y="201">N = 0</text><text x="239" y="201">N = 1</text><text x="499" y="201">N = 2</text></g>
+  <g transform="translate(0 218)"><use href="#c" x="32"/><use href="#a" x="155"/><use href="#e" x="247"/><use href="#b" x="369"/><use href="#d" x="461"/><use href="#f" x="553"/></g>
+</svg>
