@@ -1,24 +1,34 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 285" font-family="sans-serif" font-size="17" fill="currentColor">
-  <title>能壳内三个能级分别有一、三、两个正交本征态，共六个态</title>
-  <rect x="110" y="79" width="522" height="131" fill="#168c87" opacity=".11"/>
-  <g fill="none" stroke="currentColor" stroke-width="1.5">
-    <path d="M110 264V18l-5 10m5-10 5 10M110 210H632"/>
-    <path d="M110 79H632" stroke-dasharray="6 5"/>
-    <path opacity=".5" d="M151 53H384M151 108H384M151 145H384M151 182H384M151 237H384"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 314" font-family="sans-serif" font-size="17" fill="currentColor">
+  <title>四原子全盒的五个能级，能壳只选中总能量为 2ε 的六种排布</title>
+  <text x="16" y="25">全盒总能量</text><text x="292" y="25" text-anchor="middle">每个圆点代表一种排布</text><text x="461" y="25">简并度</text>
+  <rect x="95" y="140" width="542" height="46" fill="#168c87" opacity=".12"/>
+  <path d="M95 140H637M95 186H637" stroke="#168c87" stroke-dasharray="5 4"/>
+  <path d="M95 280V39l-5 9m5-9 5 9" fill="none" stroke="currentColor" stroke-width="1.5"/>
+  <g transform="translate(0 63)">
+    <text x="72" y="6" text-anchor="end">4ε</text><path d="M118 0H431" stroke="currentColor" opacity=".35"/>
+    <g fill="none" stroke="currentColor" stroke-width="2" opacity=".65"><circle cx="292" r="8"/></g>
+    <text x="486" y="6" text-anchor="middle">1</text>
   </g>
-  <g text-anchor="end"><text x="92" y="29">能量</text><text x="92" y="85">E + ΔE</text><text x="92" y="216">E</text></g>
-  <g fill="#168c87">
-    <circle cx="267" cy="108" r="8"/>
-    <circle cx="222" cy="145" r="8"/><circle cx="267" cy="145" r="8"/><circle cx="312" cy="145" r="8"/>
-    <circle cx="245" cy="182" r="8"/><circle cx="289" cy="182" r="8"/>
+  <g transform="translate(0 113)">
+    <text x="72" y="6" text-anchor="end">3ε</text><path d="M118 0H431" stroke="currentColor" opacity=".35"/>
+    <g fill="none" stroke="currentColor" stroke-width="2" opacity=".65"><circle cx="226" r="8"/><circle cx="270" r="8"/><circle cx="314" r="8"/><circle cx="358" r="8"/></g>
+    <text x="486" y="6" text-anchor="middle">4</text>
   </g>
-  <g fill="none" stroke="currentColor" stroke-width="2" opacity=".55">
-    <circle cx="245" cy="53" r="8"/><circle cx="289" cy="53" r="8"/><circle cx="267" cy="237" r="8"/>
+  <g transform="translate(0 163)">
+    <text x="72" y="6" text-anchor="end">2ε</text><path d="M118 0H431" stroke="currentColor" opacity=".35"/>
+    <g fill="#168c87"><circle cx="182" r="8"/><circle cx="226" r="8"/><circle cx="270" r="8"/><circle cx="314" r="8"/><circle cx="358" r="8"/><circle cx="402" r="8"/></g>
+    <text x="486" y="6" text-anchor="middle">6</text>
   </g>
-  <text x="420" y="59">壳外：概率为 0</text>
-  <text x="420" y="114">1 个态</text><text x="420" y="151">3 个态</text><text x="420" y="188">2 个态</text>
-  <path d="M488 101h9v88h-9M497 145h14" stroke="#168c87" stroke-width="2" fill="none"/>
-  <text x="523" y="151" fill="#168c87" font-weight="bold">Ω = 6</text>
-  <text x="420" y="243">壳外：概率为 0</text>
-  <text x="267" y="275" text-anchor="middle">每个圆点代表一个本征态</text>
+  <g transform="translate(0 213)">
+    <text x="72" y="6" text-anchor="end">ε</text><path d="M118 0H431" stroke="currentColor" opacity=".35"/>
+    <g fill="none" stroke="currentColor" stroke-width="2" opacity=".65"><circle cx="226" r="8"/><circle cx="270" r="8"/><circle cx="314" r="8"/><circle cx="358" r="8"/></g>
+    <text x="486" y="6" text-anchor="middle">4</text>
+  </g>
+  <g transform="translate(0 263)">
+    <text x="72" y="6" text-anchor="end">0</text><path d="M118 0H431" stroke="currentColor" opacity=".35"/>
+    <g fill="none" stroke="currentColor" stroke-width="2" opacity=".65"><circle cx="292" r="8"/></g>
+    <text x="486" y="6" text-anchor="middle">1</text>
+  </g>
+  <text x="538" y="169" fill="#168c87" font-weight="bold">Ω = 6</text>
+  <text x="330" y="305" text-anchor="middle">能壳内每种排布的概率为 1/6，壳外为 0</text>
 </svg>
