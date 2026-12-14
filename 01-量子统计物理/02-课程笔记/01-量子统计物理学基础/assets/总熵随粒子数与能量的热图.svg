@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 420" font-family="sans-serif" font-size="17" fill="currentColor">
+  <title>总熵 S_tot/k_B 在 (N,E) 平面上的热图：取 q=1/2、z=2/3，最大值在三个格子</title>
+  <g fill="currentColor" opacity=".04">
+    <rect x="150" y="240" width="80" height="60"/><rect x="150" y="180" width="80" height="60"/>
+    <rect x="150" y="120" width="80" height="60"/><rect x="150" y="60" width="80" height="60"/>
+    <rect x="230" y="180" width="80" height="60"/><rect x="230" y="120" width="80" height="60"/>
+    <rect x="230" y="60" width="80" height="60"/>
+    <rect x="310" y="120" width="80" height="60"/><rect x="310" y="60" width="80" height="60"/>
+    <rect x="390" y="60" width="80" height="60"/>
+  </g>
+  <g fill="#ce7928">
+    <rect x="150" y="300" width="80" height="60" opacity=".34"/>
+    <rect x="230" y="300" width="80" height="60" opacity=".44"/>
+    <rect x="230" y="240" width="80" height="60" opacity=".34"/>
+    <rect x="310" y="300" width="80" height="60" opacity=".44"/>
+    <rect x="310" y="240" width="80" height="60" opacity=".44"/>
+    <rect x="310" y="180" width="80" height="60" opacity=".24"/>
+    <rect x="390" y="300" width="80" height="60" opacity=".34"/>
+    <rect x="390" y="240" width="80" height="60" opacity=".34"/>
+    <rect x="390" y="180" width="80" height="60" opacity=".34"/>
+    <rect x="390" y="120" width="80" height="60" opacity=".14"/>
+    <rect x="470" y="300" width="80" height="60" opacity=".14"/>
+    <rect x="470" y="240" width="80" height="60" opacity=".24"/>
+    <rect x="470" y="180" width="80" height="60" opacity=".24"/>
+    <rect x="470" y="120" width="80" height="60" opacity=".14"/>
+    <rect x="470" y="60" width="80" height="60" opacity=".06"/>
+  </g>
+  <path d="M150 60H550M150 120H550M150 180H550M150 240H550M150 300H550M150 360H550M150 60V360M230 60V360M310 60V360M390 60V360M470 60V360M550 60V360" fill="none" stroke="currentColor" stroke-width="1.5" opacity=".35"/>
+  <rect x="150" y="60" width="400" height="300" fill="none" stroke="currentColor" stroke-width="2" opacity=".55"/>
+  <text x="350" y="28" text-anchor="middle" font-weight="bold">总熵随 N 与 E 的变化</text>
+  <g text-anchor="middle">
+    <text x="190" y="336">4.39</text>
+    <text x="270" y="336">5.38</text><text x="270" y="276">4.68</text>
+    <text x="350" y="336">5.38</text><text x="350" y="276">5.38</text><text x="350" y="216">3.99</text>
+    <text x="430" y="336">4.56</text><text x="430" y="276">4.97</text><text x="430" y="216">4.28</text><text x="430" y="156">2.48</text>
+    <text x="510" y="336">2.77</text><text x="510" y="276">3.47</text><text x="510" y="216">3.18</text><text x="510" y="156">2.08</text><text x="510" y="96">0.00</text>
+  </g>
+  <g text-anchor="middle">
+    <text x="190" y="382">0</text><text x="270" y="382">1</text><text x="350" y="382">2</text><text x="430" y="382">3</text><text x="510" y="382">4</text>
+  </g>
+  <g text-anchor="end">
+    <text x="135" y="336">0</text><text x="135" y="276">1</text><text x="135" y="216">2</text><text x="135" y="156">3</text><text x="135" y="96">4</text>
+  </g>
+  <text x="350" y="408" text-anchor="middle">粒子数 N</text>
+  <text x="100" y="210" transform="rotate(-90 100 210)" text-anchor="middle">能量 E / ε</text>
+</svg>
