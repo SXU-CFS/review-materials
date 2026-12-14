@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 320" font-family="sans-serif" font-size="17" fill="currentColor">
+  <title>固定体积和粒子数时，熵曲线上两处切线的斜率分别是相应温度的倒数</title>
+  <g fill="none" stroke="currentColor" stroke-width="1.5">
+    <path d="M66 275V18l-5 10m5-10 5 10M66 275H629l-10-5m10 5-10 5"/>
+    <path d="M210 184.625V275M470 89.625V275" stroke-dasharray="5 5" opacity=".45"/>
+    <path d="M80 264Q340 84 600 74" stroke-width="3"/>
+  </g>
+  <text x="12" y="27">熵 S</text><text x="585" y="304">能量 E</text>
+  <text x="420" y="28">体积、粒子数固定</text>
+  <g fill="#168c87">
+    <path d="M106 239.625L314 129.625" stroke="#168c87" stroke-width="2.5"/>
+    <circle cx="210" cy="184.625" r="6"/>
+    <text x="104" y="132">斜率 1/T₁</text><text x="210" y="302" text-anchor="middle">E₁</text>
+  </g>
+  <g fill="#ce7928">
+    <path d="M340 115.875L600 63.375" stroke="#ce7928" stroke-width="2.5"/>
+    <circle cx="470" cy="89.625" r="6"/>
+    <text x="487" y="133">斜率 1/T₂</text><text x="470" y="302" text-anchor="middle">E₂</text>
+  </g>
+  <text x="340" y="215" text-anchor="middle">右侧切线较平，T₂ &gt; T₁</text>
+</svg>

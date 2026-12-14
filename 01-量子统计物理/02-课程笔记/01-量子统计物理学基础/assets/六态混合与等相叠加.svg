@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 307" font-family="sans-serif" font-size="17" text-anchor="middle" fill="currentColor">
+  <title>六态微正则混合的密度矩阵只有对角元为六分之一，等幅同相纯态的矩阵元全部为六分之一</title>
+  <defs>
+    <path id="grid" fill="none" stroke="currentColor" opacity=".45" d="M0 0H180V180H0ZM30 0V180M60 0V180M90 0V180M120 0V180M150 0V180M0 30H180M0 60H180M0 90H180M0 120H180M0 150H180"/>
+    <g id="diag" fill="#168c87">
+      <rect width="30" height="30"/><rect x="30" y="30" width="30" height="30"/>
+      <rect x="60" y="60" width="30" height="30"/><rect x="90" y="90" width="30" height="30"/>
+      <rect x="120" y="120" width="30" height="30"/><rect x="150" y="150" width="30" height="30"/>
+    </g>
+  </defs>
+  <g font-weight="bold"><text x="172" y="27">等概率混合</text><text x="488" y="27">等幅同相叠加</text></g>
+  <g transform="translate(82 47)"><use href="#diag"/><use href="#grid"/></g>
+  <g transform="translate(398 47)"><rect width="180" height="180" fill="#ce7928"/><use href="#diag"/><use href="#grid"/></g>
+  <text x="172" y="254">非对角元全部为 0</text><text x="488" y="254">非对角元也为 1/6</text>
+  <rect x="95" y="277" width="16" height="16" fill="#168c87"/><text x="174" y="291">对角元 1/6</text>
+  <rect x="268" y="277" width="16" height="16" fill="#ce7928"/><text x="358" y="291">非对角元 1/6</text>
+  <rect x="472" y="277" width="16" height="16" fill="none" stroke="currentColor"/><text x="535" y="291">零元</text>
+</svg>

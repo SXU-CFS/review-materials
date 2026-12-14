@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 352" font-family="sans-serif" font-size="17" text-anchor="middle" fill="currentColor">
+  <title>两个激发在四个位置上的六种排布，按左半盒激发数分为一、四、一种</title>
+  <defs>
+    <g id="box" fill="none" stroke="currentColor">
+      <rect width="156" height="46" rx="8" opacity=".55"/>
+      <path d="M78 1v44" stroke-dasharray="4 4"/>
+      <g stroke-width="2"><circle cx="24" cy="23" r="9"/><circle cx="56" cy="23" r="9"/><circle cx="100" cy="23" r="9"/><circle cx="132" cy="23" r="9"/></g>
+    </g>
+    <circle id="on" cy="23" r="10" fill="#168c87"/>
+  </defs>
+  <circle cx="205" cy="26" r="9" fill="none" stroke="currentColor" stroke-width="2"/><text x="267" y="32">基态 0</text>
+  <use href="#on" x="370" y="3"/><text x="432" y="32">激发态 1</text>
+  <g font-weight="bold"><text x="110" y="79">左侧 0 个</text><text x="330" y="79">左侧 1 个</text><text x="550" y="79">左侧 2 个</text></g>
+  <g transform="translate(32 187)"><use href="#box"/><use href="#on" x="100"/><use href="#on" x="132"/></g>
+  <g transform="translate(252 94)"><use href="#box"/><use href="#on" x="24"/><use href="#on" x="100"/></g>
+  <g transform="translate(252 148)"><use href="#box"/><use href="#on" x="24"/><use href="#on" x="132"/></g>
+  <g transform="translate(252 202)"><use href="#box"/><use href="#on" x="56"/><use href="#on" x="100"/></g>
+  <g transform="translate(252 256)"><use href="#box"/><use href="#on" x="56"/><use href="#on" x="132"/></g>
+  <g transform="translate(472 187)"><use href="#box"/><use href="#on" x="24"/><use href="#on" x="56"/></g>
+  <g fill="#168c87" font-weight="bold"><text x="110" y="333">1 种 · 1/6</text><text x="330" y="333">4 种 · 4/6</text><text x="550" y="333">1 种 · 1/6</text></g>
+</svg>
