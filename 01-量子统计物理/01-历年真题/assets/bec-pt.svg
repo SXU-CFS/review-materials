@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 200" width="260" height="200" role="img" aria-label="理想玻色气体 p-T 相界曲线 p_c 正比于 T 的五次方之二">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 200" width="260" height="200" role="img" aria-label="理想玻色气体 p-T 相界曲线 p_c 正比于 T 的二分之五次方">
   <style>
     .axis { stroke: currentColor; stroke-width: 1.2; fill: none; }
     .curve { stroke: currentColor; stroke-width: 1.8; fill: none; }
@@ -12,16 +12,14 @@
     <path class="axis" d="M238 170 l-7 -3.5 v7 z" fill="currentColor" stroke="none"/>
     <path class="axis" d="M40 28 l-3.5 7 h7 z" fill="currentColor" stroke="none"/>
   </g>
-  <path class="curve" d="M48 168 C110 150 172 112 226 58"/>
-  <path class="dash" d="M150 170 V114"/>
+  <path class="curve" d="M40 170 C90 170 160 157 226 58"/>
   <g class="lab">
     <text x="26" y="34">p</text>
     <text x="240" y="184">T</text>
-    <text x="150" y="186">T<tspan dy="3" font-size="9">c</tspan></text>
     <text x="46" y="66">p<tspan dy="3" font-size="9">c</tspan><tspan dy="-3">(T) ∝ T</tspan><tspan dy="-6" font-size="9">5/2</tspan></text>
   </g>
   <g class="tag">
     <text x="168" y="152">非凝聚气体</text>
-    <text x="46" y="46">沿曲线凝聚</text>
+    <text x="46" y="46">临界及凝聚态在曲线上</text>
   </g>
 </svg>

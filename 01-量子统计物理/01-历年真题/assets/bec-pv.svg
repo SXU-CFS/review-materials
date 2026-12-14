@@ -13,7 +13,7 @@
     <path class="axis" d="M40 28 l-3.5 7 h7 z" fill="currentColor" stroke="none"/>
   </g>
   <g>
-    <path class="curve" d="M50 84 H112 C150 85 196 122 228 156"/>
+    <path class="curve" d="M40 84 H112 C145 84 180 104 228 111"/>
     <path class="dash" d="M112 172 V84"/>
   </g>
   <g class="lab">

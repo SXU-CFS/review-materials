@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 430 285" role="img" aria-label="二维电子气磁化强度分段线性上升，磁化率分段恒定，在整数填充处有负脉冲">
+  <g fill="none" stroke="currentColor">
+    <path d="M52 28V124 M52 76H410 M52 165V250 M52 218H410"/>
+    <path stroke-dasharray="3 4" opacity=".5" d="M52 36H396 M52 116H396 M126 36V218 M156 36V218 M216 36V218 M396 36V218"/>
+    <path stroke-width="2" d="M108 116L126 36 M126 116L156 36 M156 116L216 36 M216 116L396 36 M396 116H426"/>
+    <path stroke-width="2" d="M108 168H126 M126 188H156 M156 203H216 M216 213H396 M396 218H426"/>
+    <path d="M126 188V245m-4 -7 4 7 4 -7 M156 203V245m-4 -7 4 7 4 -7 M216 213V245m-4 -7 4 7 4 -7 M396 218V245m-4 -7 4 7 4 -7"/>
+  </g>
+  <g fill="currentColor" font-size="12">
+    <text x="12" y="16">M / (nμ₀)</text><text x="28" y="40">+1</text><text x="35" y="80">0</text><text x="28" y="120">−1</text>
+    <text x="12" y="152">χ H₀ / (nμ₀)</text><text x="35" y="222">0</text><text x="65" y="80">…</text><text x="65" y="210">…</text>
+    <text x="117" y="263">1/4</text><text x="147" y="263">1/3</text><text x="207" y="263">1/2</text><text x="392" y="263">1</text>
+    <text x="358" y="280">H / H₀</text><text x="248" y="240">↓ 负 δ 峰</text>
+  </g>
+</svg>

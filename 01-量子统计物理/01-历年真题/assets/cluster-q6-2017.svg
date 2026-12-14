@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 200" width="240" height="200" role="img" aria-label="2020 位形积分图示：边 (1,2)、(1,4)、(2,3)、(4,6)、(5,6)">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 200" width="240" height="200" role="img" aria-label="2017–2018 位形积分图示：边 (1,2)、(1,4)、(2,3)、(4,6)、(5,6)">
   <style>
     .bond { stroke: currentColor; stroke-width: 1.6; fill: none; stroke-linecap: round; }
     .node { fill: var(--background-primary, #ffffff); stroke: currentColor; stroke-width: 1.6; }
