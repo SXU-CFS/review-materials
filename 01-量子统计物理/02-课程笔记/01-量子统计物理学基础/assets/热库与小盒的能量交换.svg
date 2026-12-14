@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 314" font-family="sans-serif" font-size="17" fill="currentColor">
   <title>小盒与热库相对于各自平均能量的偏差始终等大反向</title>
-  <text x="330" y="27" text-anchor="middle">能量相对各自平均值的偏差（示意）</text>
+  <text x="330" y="27" text-anchor="middle">能量相对各自平均值的偏差（每步 ±ε）</text>
   <g stroke="currentColor" opacity=".45">
     <path d="M110 94H630M110 224H630"/>
     <path d="M265 54V134M265 168V271M441 54V134M441 168V271" stroke-dasharray="5 5"/>
@@ -9,8 +9,8 @@
     <text x="265" y="157" fill="#168c87">小盒吸热</text><text x="441" y="157" fill="#ce7928">小盒放热</text>
   </g>
   <g fill="none" stroke-width="3.5" stroke-linejoin="round">
-    <path id="trace" stroke="#168c87" d="M110 94h40v-17h50v41h65V60h55v23h57v-12h64v53h52V89h46v15h45V74h46"/>
-    <path stroke="#ce7928" transform="translate(0 318) scale(1 -1)" d="M110 94h40v-17h50v41h65V60h55v23h57v-12h64v53h52V89h46v15h45V74h46"/>
+    <path id="trace" stroke="#168c87" d="M110 101h40V80h50v21h65V80h55v21h57V80h64v21h52v21h46V101h45V80h46"/>
+    <path stroke="#ce7928" transform="translate(0 318) scale(1 -1)" d="M110 101h40V80h50v21h65V80h55v21h57V80h64v21h52v21h46V101h45V80h46"/>
   </g>
   <path stroke="currentColor" fill="none" d="M110 289H558l-9 -5m9 5-9 5"/><text x="575" y="295">时间</text>
 </svg>
