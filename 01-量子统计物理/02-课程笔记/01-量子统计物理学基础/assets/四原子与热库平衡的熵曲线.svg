@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 320" font-family="sans-serif" font-size="17" fill="currentColor">
+  <title>四原子小盒与热库平衡：小盒熵峰在 2ε，加上热库线性项后总熵峰移到 ε</title>
+  <g fill="none" stroke="currentColor" stroke-width="1.5">
+    <path d="M90 240V40l-5 10m5-10 5 10M90 240H630l-10-5m10 5-10 5"/>
+    <path d="M90 240v6M210 240v6M330 240v6M450 240v6M570 240v6M84 240h6M84 200h6M84 160h6M84 120h6M84 80h6M84 40h6" opacity=".7"/>
+  </g>
+  <text x="12" y="30">S / k<tspan dy="4" font-size="13">B</tspan><tspan dy="-4" font-size="15">（相对值）</tspan></text>
+  <text x="360" y="300" text-anchor="middle">小盒能量 E</text>
+  <text x="630" y="25" text-anchor="end" font-size="15" opacity=".75">q = 1/2，βε = ln 2</text>
+  <g text-anchor="middle">
+    <text x="90" y="260">0</text><text x="210" y="260">ε</text><text x="330" y="260">2ε</text>
+    <text x="450" y="260">3ε</text><text x="570" y="260">4ε</text>
+  </g>
+  <g text-anchor="end">
+    <text x="78" y="246">0</text><text x="78" y="206">1</text><text x="78" y="166">2</text>
+    <text x="78" y="126">3</text><text x="78" y="86">4</text><text x="78" y="46">5</text>
+  </g>
+  <path d="M90 240L210 184.55L330 168.33L450 184.55L570 240" fill="none" stroke="#168c87" stroke-width="2.5" stroke-dasharray="6 4"/>
+  <g fill="none" stroke="#168c87" stroke-width="2.5">
+    <circle cx="90" cy="240" r="5.5"/><circle cx="210" cy="184.55" r="5.5"/>
+    <circle cx="330" cy="168.33" r="5.5"/><circle cx="450" cy="184.55" r="5.5"/>
+    <circle cx="570" cy="240" r="5.5"/>
+  </g>
+  <path d="M90 89.10L210 61.37L330 72.88L450 116.82L570 200" fill="none" stroke="#ce7928" stroke-width="2.5"/>
+  <g fill="#ce7928">
+    <circle cx="90" cy="89.10" r="6"/><circle cx="210" cy="61.37" r="6"/>
+    <circle cx="330" cy="72.88" r="6"/><circle cx="450" cy="116.82" r="6"/>
+    <circle cx="570" cy="200" r="6"/>
+  </g>
+  <path d="M210 240V61.37" stroke="#ce7928" stroke-width="1.5" stroke-dasharray="4 4" opacity=".35"/>
+  <text x="225" y="50" fill="#ce7928">总熵峰：E = ε</text>
+  <text x="330" y="205" fill="#168c87" text-anchor="middle">小盒熵峰在 2ε</text>
+</svg>
