@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 336" font-family="sans-serif" font-size="17" text-anchor="middle" fill="currentColor">
+  <title>按左侧激发数分块的混合态密度矩阵：对角元为 1/6，中间 4×4 块的非对角元为 1/6，其余为 0</title>
+  <defs>
+    <path id="grid" fill="none" stroke="currentColor" opacity=".45" d="M0 0H180V180H0ZM30 0V180M60 0V180M90 0V180M120 0V180M150 0V180M0 30H180M0 60H180M0 90H180M0 120H180M0 150H180"/>
+    <path id="block" fill="none" stroke="currentColor" stroke-width="2.2" opacity=".7" d="M30 0V180M150 0V180M0 30H180M0 150H180"/>
+    <g id="diag" fill="#168c87">
+      <rect width="30" height="30"/><rect x="30" y="30" width="30" height="30"/>
+      <rect x="60" y="60" width="30" height="30"/><rect x="90" y="90" width="30" height="30"/>
+      <rect x="120" y="120" width="30" height="30"/><rect x="150" y="150" width="30" height="30"/>
+    </g>
+    <g id="midoff" fill="#ce7928">
+      <rect x="60" y="30" width="30" height="30"/><rect x="90" y="30" width="30" height="30"/><rect x="120" y="30" width="30" height="30"/>
+      <rect x="30" y="60" width="30" height="30"/><rect x="90" y="60" width="30" height="30"/><rect x="120" y="60" width="30" height="30"/>
+      <rect x="30" y="90" width="30" height="30"/><rect x="60" y="90" width="30" height="30"/><rect x="120" y="90" width="30" height="30"/>
+      <rect x="30" y="120" width="30" height="30"/><rect x="60" y="120" width="30" height="30"/><rect x="90" y="120" width="30" height="30"/>
+    </g>
+  </defs>
+  <text x="190" y="26" font-weight="bold">按左侧激发数分块的密度矩阵</text>
+  <g transform="translate(100 44)">
+    <use href="#midoff"/>
+    <use href="#diag"/>
+    <use href="#grid"/>
+    <use href="#block"/>
+  </g>
+  <rect x="104" y="244" width="16" height="16" fill="#168c87"/>
+  <text x="128" y="258" text-anchor="start">对角元 1/6</text>
+  <rect x="104" y="276" width="16" height="16" fill="#ce7928"/>
+  <text x="128" y="290" text-anchor="start">中间块非对角元 1/6</text>
+  <rect x="104" y="308" width="16" height="16" fill="none" stroke="currentColor"/>
+  <text x="128" y="322" text-anchor="start">其余矩阵元 0</text>
+</svg>
