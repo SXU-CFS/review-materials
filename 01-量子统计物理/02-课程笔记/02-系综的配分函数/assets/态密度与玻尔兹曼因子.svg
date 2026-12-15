@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 340" font-family="sans-serif" font-size="17" fill="currentColor">
-  <title>态密度与玻尔兹曼因子的乘积在 E* 处最大，积分给出配分函数</title>
+  <title>态密度与玻尔兹曼因子的乘积在 E* 附近最大，各能量段贡献相加给出配分函数</title>
   <text x="330" y="22" text-anchor="middle">配分函数是态密度与玻尔兹曼因子的重叠</text>
   <g fill="none" stroke="currentColor" stroke-width="1.5">
     <path d="M80 55V260H640l-10-5m10 5-10 5"/>
@@ -38,5 +38,5 @@
   <text x="145" y="140" fill="#ce7928">e<tspan dy="-6" font-size="13">−βE</tspan></text>
   <text x="400" y="66" fill="#ce7928">g(E) e<tspan dy="-6" font-size="13">−βE</tspan></text>
   <text x="310.0" y="100" fill="#ce7928">E*</text>
-  <text x="450" y="235" text-anchor="middle" opacity=".8">面积 ∝ Z(β)</text>
+  <text x="450" y="235" text-anchor="middle" opacity=".8">各段贡献之和 ∝ Z(β)</text>
 </svg>
