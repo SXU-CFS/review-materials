@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 420" font-family="sans-serif" font-size="17" fill="currentColor">
+  <title>取对数后只保留连通集团：二粒子集团给 a2，三粒子集团（链和三角）与两个独立二粒子集团给 a3</title>
+  <text x="330" y="24" text-anchor="middle">lnΞ 只留下连通集团；集团拓扑决定维里系数</text>
+
+  <!-- b1 single particle -->
+  <circle cx="90" cy="85" r="13" fill="#168c87"/>
+  <text x="115" y="91" font-size="16">b<tspan dy="4" font-size="11">1</tspan><tspan dy="-4">(V,T)：单粒子</tspan></text>
+
+  <!-- b2 pair -->
+  <path d="M333 85H377" stroke="#ce7928" stroke-width="4" stroke-linecap="round"/>
+  <circle cx="320" cy="85" r="13" fill="#168c87"/>
+  <circle cx="390" cy="85" r="13" fill="#168c87"/>
+  <text x="412" y="91" font-size="14">b<tspan dy="3" font-size="10">2</tspan><tspan dy="-3">(V,T)：二粒子连通集团 → a</tspan><tspan dy="3" font-size="10">2</tspan></text>
+
+  <!-- b2 squared: two disconnected pairs -->
+  <path d="M67 175H98" stroke="#ce7928" stroke-width="4" stroke-linecap="round"/>
+  <circle cx="55" cy="175" r="12" fill="#168c87"/>
+  <circle cx="110" cy="175" r="12" fill="#168c87"/>
+  <path d="M162 175H193" stroke="#ce7928" stroke-width="4" stroke-linecap="round"/>
+  <circle cx="150" cy="175" r="12" fill="#168c87"/>
+  <circle cx="205" cy="175" r="12" fill="#168c87"/>
+  <text x="55" y="208" font-size="14">b<tspan dy="3" font-size="10">2</tspan><tspan dy="-3">(V,T)</tspan><tspan dy="-6" font-size="10">2</tspan><tspan dy="6">：两个独立二粒子集团</tspan></text>
+
+  <!-- b3 chain -->
+  <path d="M342 175H378M402 175H438" stroke="#ce7928" stroke-width="4" stroke-linecap="round"/>
+  <circle cx="330" cy="175" r="12" fill="#168c87"/>
+  <circle cx="390" cy="175" r="12" fill="#168c87"/>
+  <circle cx="450" cy="175" r="12" fill="#168c87"/>
+  <text x="475" y="181" font-size="13">b<tspan dy="3" font-size="9">3</tspan><tspan dy="-3">(V,T)：链（2 根 f 键）</tspan></text>
+
+  <!-- b3 triangle -->
+  <path d="M110 245L70 315M110 245L150 315M70 315H150" stroke="#ce7928" stroke-width="4" stroke-linecap="round"/>
+  <circle cx="110" cy="245" r="13" fill="#168c87"/>
+  <circle cx="70" cy="315" r="13" fill="#168c87"/>
+  <circle cx="150" cy="315" r="13" fill="#168c87"/>
+  <text x="185" y="282" font-size="14">b<tspan dy="3" font-size="10">3</tspan><tspan dy="-3">(V,T)：三角（3 根 f 键）</tspan></text>
+  <text x="185" y="304" font-size="14" opacity=".8">三条边都连上</text>
+
+  <!-- note about more topologies -->
+  <text x="430" y="285" font-size="14" opacity=".8">连通拓扑不止一种</text>
+  <text x="430" y="307" font-size="14" opacity=".8">四粒子 6 种拓扑见图4</text>
+
+  <!-- formulas -->
+  <text x="330" y="375" text-anchor="middle" font-size="17">a<tspan dy="4" font-size="12">2</tspan><tspan dy="-4"> = −b</tspan><tspan dy="4" font-size="12">2</tspan><tspan dy="-4">(V,T)</tspan><tspan dx="25">a</tspan><tspan dy="4" font-size="12">3</tspan><tspan dy="-4"> = 4 b</tspan><tspan dy="4" font-size="12">2</tspan><tspan dy="-4">(V,T)</tspan><tspan dy="-6" font-size="12">2</tspan><tspan dy="6"> − 2 b</tspan><tspan dy="4" font-size="12">3</tspan><tspan dy="-4">(V,T)</tspan></text>
+  <text x="330" y="405" text-anchor="middle" font-size="14" opacity=".75">二粒子集团给 a<tspan dy="3" font-size="10">2</tspan><tspan dy="-3">；三粒子集团（链、三角）和两个独立二粒子集团给 a</tspan><tspan dy="3" font-size="10">3</tspan></text>
+</svg>

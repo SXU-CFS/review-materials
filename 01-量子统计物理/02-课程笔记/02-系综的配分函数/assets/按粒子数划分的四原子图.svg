@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 550" font-family="sans-serif" font-size="17" fill="currentColor">
+  <title>方案一：按粒子数 N=0,1,2,3,4 分档，实线是相互作用线 w</title>
+  <text x="330" y="24" text-anchor="middle">方案一：按粒子数分档（实线是相互作用线 w）</text>
+  <text x="330" y="48" text-anchor="middle" font-size="13" opacity=".8">四个位置任意两处都可成键；图中连线是相互作用线 w，不是 f 键，也不是集团图</text>
+  <circle cx="87.0" cy="83.0" r="9" fill="none" stroke="currentColor" stroke-width="1.5" opacity=".7"/>
+  <circle cx="121.0" cy="83.0" r="9" fill="none" stroke="currentColor" stroke-width="1.5" opacity=".7"/>
+  <circle cx="87.0" cy="117.0" r="9" fill="none" stroke="currentColor" stroke-width="1.5" opacity=".7"/>
+  <circle cx="121.0" cy="117.0" r="9" fill="none" stroke="currentColor" stroke-width="1.5" opacity=".7"/>
+  <text x="210" y="102" font-size="16">N=0：空盒，1 种 → Ξ<tspan dy="3" font-size="11">0</tspan><tspan dy="-3"> = 1</tspan></text>
+  <text x="210" y="124" font-size="13" opacity=".75">不占任何位置</text>
+  <circle cx="87.0" cy="168.0" r="9" fill="#168c87" stroke="#168c87" stroke-width="1.5"/>
+  <circle cx="121.0" cy="168.0" r="9" fill="none" stroke="currentColor" stroke-width="1.5" opacity=".7"/>
+  <circle cx="87.0" cy="202.0" r="9" fill="none" stroke="currentColor" stroke-width="1.5" opacity=".7"/>
+  <circle cx="121.0" cy="202.0" r="9" fill="none" stroke="currentColor" stroke-width="1.5" opacity=".7"/>
+  <text x="210" y="187" font-size="16">N=1：4 个位置任选 1 个 → Ξ<tspan dy="3" font-size="11">1</tspan><tspan dy="-3"> = 4y</tspan></text>
+  <text x="210" y="209" font-size="13" opacity=".75">只看一个固定位置时权重是 y，四个位置共有 4 倍</text>
+  <path d="M87.0 253.0L121.0 253.0" stroke="#168c87" stroke-width="3.2" stroke-linecap="round"/>
+  <circle cx="87.0" cy="253.0" r="9" fill="#168c87" stroke="#168c87" stroke-width="1.5"/>
+  <circle cx="121.0" cy="253.0" r="9" fill="#168c87" stroke="#168c87" stroke-width="1.5"/>
+  <circle cx="87.0" cy="287.0" r="9" fill="none" stroke="currentColor" stroke-width="1.5" opacity=".7"/>
+  <circle cx="121.0" cy="287.0" r="9" fill="none" stroke="currentColor" stroke-width="1.5" opacity=".7"/>
+  <text x="210" y="272" font-size="16">N=2：6 对位置任选 1 对 → Ξ<tspan dy="3" font-size="11">2</tspan><tspan dy="-3"> = 6w y</tspan><tspan dy="-6" font-size="10">2</tspan></text>
+  <text x="210" y="294" font-size="13" opacity=".75">两端都占据，才多出一根权重 w 的键</text>
+  <path d="M87.0 338.0L121.0 338.0" stroke="#168c87" stroke-width="3.2" stroke-linecap="round"/>
+  <path d="M87.0 338.0L87.0 372.0" stroke="#168c87" stroke-width="3.2" stroke-linecap="round"/>
+  <path d="M121.0 338.0L87.0 372.0" stroke="#168c87" stroke-width="3.2" stroke-linecap="round"/>
+  <circle cx="87.0" cy="338.0" r="9" fill="#168c87" stroke="#168c87" stroke-width="1.5"/>
+  <circle cx="121.0" cy="338.0" r="9" fill="#168c87" stroke="#168c87" stroke-width="1.5"/>
+  <circle cx="87.0" cy="372.0" r="9" fill="#168c87" stroke="#168c87" stroke-width="1.5"/>
+  <circle cx="121.0" cy="372.0" r="9" fill="none" stroke="currentColor" stroke-width="1.5" opacity=".7"/>
+  <text x="210" y="357" font-size="16">N=3：4 组三位置，每组 3 根键 → Ξ<tspan dy="3" font-size="11">3</tspan><tspan dy="-3"> = 4w</tspan><tspan dy="-6" font-size="10">3</tspan><tspan dy="6"> y</tspan><tspan dy="-6" font-size="10">3</tspan></text>
+  <text x="210" y="379" font-size="13" opacity=".75">三个顶点两两相连，构成三角形</text>
+  <path d="M87.0 423.0L121.0 423.0" stroke="#168c87" stroke-width="3.2" stroke-linecap="round"/>
+  <path d="M87.0 423.0L87.0 457.0" stroke="#168c87" stroke-width="3.2" stroke-linecap="round"/>
+  <path d="M87.0 423.0L121.0 457.0" stroke="#168c87" stroke-width="3.2" stroke-linecap="round"/>
+  <path d="M121.0 423.0L87.0 457.0" stroke="#168c87" stroke-width="3.2" stroke-linecap="round"/>
+  <path d="M121.0 423.0L121.0 457.0" stroke="#168c87" stroke-width="3.2" stroke-linecap="round"/>
+  <path d="M87.0 457.0L121.0 457.0" stroke="#168c87" stroke-width="3.2" stroke-linecap="round"/>
+  <circle cx="87.0" cy="423.0" r="9" fill="#168c87" stroke="#168c87" stroke-width="1.5"/>
+  <circle cx="121.0" cy="423.0" r="9" fill="#168c87" stroke="#168c87" stroke-width="1.5"/>
+  <circle cx="87.0" cy="457.0" r="9" fill="#168c87" stroke="#168c87" stroke-width="1.5"/>
+  <circle cx="121.0" cy="457.0" r="9" fill="#168c87" stroke="#168c87" stroke-width="1.5"/>
+  <text x="210" y="442" font-size="16">N=4：四位置全占，6 根键 → Ξ<tspan dy="3" font-size="11">4</tspan><tspan dy="-3"> = w</tspan><tspan dy="-6" font-size="10">6</tspan><tspan dy="6"> y</tspan><tspan dy="-6" font-size="10">4</tspan></text>
+  <text x="210" y="464" font-size="13" opacity=".75">完全图 K<tspan dy="3" font-size="10">4</tspan> 的六条边全部连上</text>
+  <text x="330" y="505" text-anchor="middle" font-size="16">逐档相加：Ξ = 1 + 4y + 6w y<tspan dy="-6" font-size="10">2</tspan><tspan dy="6"> + 4w</tspan><tspan dy="-6" font-size="10">3</tspan><tspan dy="6"> y</tspan><tspan dy="-6" font-size="10">3</tspan><tspan dy="6"> + w</tspan><tspan dy="-6" font-size="10">6</tspan><tspan dy="6"> y</tspan><tspan dy="-6" font-size="10">4</tspan></text>
+  <text x="330" y="535" text-anchor="middle" font-size="13" opacity=".8">方案一先按粒子数把所有相互作用线 w 的构型相加；取对数与集团划分见方案二</text>
+</svg>
