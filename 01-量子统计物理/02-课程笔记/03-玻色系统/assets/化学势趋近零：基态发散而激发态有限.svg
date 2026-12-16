@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 360" font-family="sans-serif" font-size="17" fill="currentColor">
+  <title>化学势趋近零时，基态平均占据数发散，而固定能量的激发态占据数保持有限</title>
+    <defs>
+    <marker id="axis" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto" markerUnits="strokeWidth">
+      <path d="M0 0L8 4L0 8Z" fill="currentColor"/>
+    </marker>
+  </defs>
+  <defs>
+    <clipPath id="plot3"><rect x="70" y="48" width="550" height="252"/></clipPath>
+  </defs>
+  <text x="330" y="26" text-anchor="middle">μ → 0⁻：只有基态占据数发散</text>
+  <g fill="none" stroke="currentColor" stroke-width="1.3">
+    <path d="M70 300H645" marker-end="url(#axis)"/>
+    <path d="M70 300V40" marker-end="url(#axis)"/>
+    <path d="M620 48V306" stroke-dasharray="5 5" opacity=".65"/>
+  </g>
+  <g stroke="currentColor" opacity=".2">
+    <path d="M207.5 48V300"/><path d="M345 48V300"/><path d="M482.5 48V300"/>
+    <path d="M70 250H620"/><path d="M70 200H620"/><path d="M70 150H620"/><path d="M70 100H620"/>
+  </g>
+  <g clip-path="url(#plot3)" fill="none" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M70.0 299.1 L79.2 299.0 L88.3 298.9 L97.5 298.9 L106.7 298.8 L115.8 298.7 L125.0 298.6 L134.2 298.5 L143.3 298.4 L152.5 298.3 L161.7 298.2 L170.8 298.0 L180.0 297.9 L189.2 297.7 L198.3 297.6 L207.5 297.4 L216.7 297.2 L225.8 297.0 L235.0 296.8 L244.2 296.5 L253.3 296.3 L262.5 296.0 L271.7 295.7 L280.8 295.4 L290.0 295.0 L299.2 294.6 L308.3 294.2 L317.5 293.8 L326.7 293.3 L335.8 292.8 L345.0 292.2 L354.2 291.5 L363.3 290.9 L372.5 290.1 L381.7 289.3 L390.8 288.4 L400.0 287.4 L409.2 286.2 L418.3 285.0 L427.5 283.6 L436.7 282.1 L445.8 280.4 L455.0 278.4 L464.2 276.3 L473.3 273.8 L482.5 270.9 L491.7 267.6 L500.8 263.7 L510.0 259.2 L519.2 253.8 L528.3 247.2 L537.5 239.2 L546.7 229.0 L555.8 215.9 L565.0 198.3 L574.2 173.6 L583.3 136.4 L592.5 74.2 L601.7 50.0 L601.7 50.0" stroke="#168c87" stroke-width="3.2"/>
+    <path d="M70.0 299.4 L97.5 299.3 L125.0 299.2 L152.5 299.0 L180.0 298.7 L207.5 298.4 L235.0 298.1 L262.5 297.6 L290.0 297.1 L317.5 296.4 L345.0 295.5 L372.5 294.4 L400.0 293.0 L427.5 291.2 L455.0 288.8 L482.5 285.6 L510.0 281.3 L537.5 275.1 L565.0 265.7 L592.5 250.7 L620.0 222.9 L620.0 222.9" stroke="#ce7928" stroke-width="2.8"/>
+    <path d="M70.0 299.7 L97.5 299.6 L125.0 299.5 L152.5 299.4 L180.0 299.2 L207.5 299.1 L235.0 298.9 L262.5 298.6 L290.0 298.3 L317.5 297.9 L345.0 297.4 L372.5 296.8 L400.0 296.0 L427.5 295.0 L455.0 293.8 L482.5 292.2 L510.0 290.1 L537.5 287.4 L565.0 283.6 L592.5 278.4 L620.0 270.9 L620.0 270.9" stroke="currentColor" stroke-width="2.6" stroke-dasharray="7 5" opacity=".8"/>
+  </g>
+  <g font-size="14" text-anchor="end">
+    <text x="60" y="305">0</text><text x="60" y="255">1</text><text x="60" y="205">2</text>
+    <text x="60" y="155">3</text><text x="60" y="105">4</text><text x="60" y="55">5</text>
+  </g>
+  <g font-size="14" text-anchor="middle">
+    <text x="70" y="322">−4</text><text x="207.5" y="322">−3</text><text x="345" y="322">−2</text>
+    <text x="482.5" y="322">−1</text><text x="620" y="322">0</text>
+  </g>
+  <text x="345" y="350" text-anchor="middle">μ / (k<tspan dy="4" font-size="12">B</tspan><tspan dy="-4">T)</tspan></text>
+  <text x="30" y="44" text-anchor="middle">n̄</text>
+  <text x="606" y="42" text-anchor="end" font-size="13" opacity=".8">μ = 0 上限</text>
+  <g font-size="14">
+    <path d="M88 72H124" stroke="#168c87" stroke-width="3.2"/>
+    <text x="134" y="77" fill="#168c87">基态 ε = 0：发散</text>
+    <path d="M88 98H124" stroke="#ce7928" stroke-width="2.8"/>
+    <text x="134" y="103" fill="#ce7928">激发态 ε = 0.5 k<tspan dy="4" font-size="11">B</tspan><tspan dy="-4">T：1.54</tspan></text>
+    <path d="M88 124H124" stroke="currentColor" stroke-width="2.6" stroke-dasharray="7 5" opacity=".8"/>
+    <text x="134" y="129">激发态 ε = k<tspan dy="4" font-size="11">B</tspan><tspan dy="-4">T：0.58</tspan></text>
+  </g>
+  <text x="612" y="212" text-anchor="end" font-size="13" fill="#ce7928">1.54</text>
+  <text x="612" y="262" text-anchor="end" font-size="13">0.58</text>
+</svg>

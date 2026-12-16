@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 310" font-family="sans-serif" font-size="17" fill="currentColor">
+  <title>普通低温分布把粒子分散在许多低能态中，玻色凝聚则让宏观比例的粒子集中在同一个基态</title>
+  <g text-anchor="middle" font-size="16" font-weight="bold">
+    <text x="170" y="28">普通低温分布</text>
+    <text x="490" y="28" fill="#168c87">玻色-爱因斯坦凝聚</text>
+  </g>
+  <g stroke="currentColor" stroke-width="1.3" opacity=".55">
+    <path d="M40 62H300M40 96H300M40 130H300M40 164H300M40 198H300M40 232H300"/>
+    <path d="M355 62H615M355 96H615M355 130H615M355 164H615M355 198H615"/>
+  </g>
+  <path d="M355 232H615" stroke="#168c87" stroke-width="2.4"/>
+  <!-- left: particles spread over several low-energy states -->
+  <g fill="#ce7928">
+    <circle cx="58" cy="125" r="5.5"/>
+    <circle cx="58" cy="159" r="5.5"/><circle cx="76" cy="159" r="5.5"/>
+    <circle cx="58" cy="193" r="5.5"/><circle cx="76" cy="193" r="5.5"/><circle cx="94" cy="193" r="5.5"/><circle cx="112" cy="193" r="5.5"/>
+    <circle cx="58" cy="227" r="5.5"/><circle cx="76" cy="227" r="5.5"/><circle cx="94" cy="227" r="5.5"/><circle cx="112" cy="227" r="5.5"/><circle cx="130" cy="227" r="5.5"/>
+  </g>
+  <!-- right: two excited particles and macroscopic ground-state occupation -->
+  <g fill="#ce7928">
+    <circle cx="373" cy="159" r="5.5"/><circle cx="373" cy="193" r="5.5"/>
+  </g>
+  <g fill="#168c87">
+    <circle cx="373" cy="227" r="5.5"/><circle cx="391" cy="227" r="5.5"/><circle cx="409" cy="227" r="5.5"/><circle cx="427" cy="227" r="5.5"/><circle cx="445" cy="227" r="5.5"/>
+    <circle cx="463" cy="227" r="5.5"/><circle cx="481" cy="227" r="5.5"/><circle cx="499" cy="227" r="5.5"/><circle cx="517" cy="227" r="5.5"/><circle cx="535" cy="227" r="5.5"/>
+  </g>
+  <g text-anchor="middle" font-size="14">
+    <text x="170" y="266" fill="currentColor">分布在许多低能量子态</text>
+    <text x="489" y="266" fill="#168c87">同一个量子态被宏观占据</text>
+    <text x="170" y="289" fill="currentColor" opacity=".85">N₀/N → 0（热力学极限）</text>
+    <text x="489" y="289" fill="#168c87">N₀/N &gt; 0（热力学极限）</text>
+  </g>
+</svg>

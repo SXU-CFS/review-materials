@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 330" font-family="sans-serif" font-size="17" fill="currentColor">
+  <title>正常相的一阶关联函数随距离趋于零，凝聚相趋于非零常数 n0/n</title>
+    <defs>
+    <marker id="axis" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto" markerUnits="strokeWidth">
+      <path d="M0 0L8 4L0 8Z" fill="currentColor"/>
+    </marker>
+  </defs>
+  <text x="330" y="26" text-anchor="middle">一阶关联函数：远处是否还保留相干？</text>
+  <g fill="none" stroke="currentColor" stroke-width="1.3">
+    <path d="M75 270H615" marker-end="url(#axis)"/>
+    <path d="M75 270V40" marker-end="url(#axis)"/>
+  </g>
+  <path d="M75 70H590" stroke="currentColor" stroke-dasharray="4 5" opacity=".3" fill="none"/>
+  <path d="M75 170H590" stroke="#168c87" stroke-dasharray="6 5" opacity=".7" fill="none"/>
+  <path d="M75 70 C120 70 145 108 185 162 S250 246 315 263 S475 270 590 270" fill="none" stroke="#ce7928" stroke-width="3" stroke-dasharray="8 5"/>
+  <path d="M75 70 C122 70 147 100 185 128 S245 166 310 169 S470 170 590 170" fill="none" stroke="#168c87" stroke-width="3.2"/>
+  <g font-size="14">
+    <text x="63" y="75" text-anchor="end">1</text>
+    <text x="63" y="275" text-anchor="end">0</text>
+    <text x="58" y="175" text-anchor="end" fill="#168c87">n<tspan dy="4" font-size="11">0</tspan><tspan dy="-4">/n</tspan></text>
+  </g>
+  <text x="26" y="36" font-size="16">g<tspan dy="-6" font-size="11">(1)</tspan><tspan dy="6">(R)</tspan></text>
+  <text x="620" y="275" font-size="16">R</text>
+  <text x="330" y="110" fill="#168c87" font-size="15">凝聚相：远距离仍趋于 n<tspan dy="4" font-size="11">0</tspan><tspan dy="-4">/n &gt; 0</tspan></text>
+  <text x="315" y="238" fill="#ce7928" font-size="15">正常相：远距离关联趋于零</text>
+  <text x="380" y="312" text-anchor="middle" font-size="13" opacity=".8">R = |r − r′|；曲线为定性示意</text>
+</svg>

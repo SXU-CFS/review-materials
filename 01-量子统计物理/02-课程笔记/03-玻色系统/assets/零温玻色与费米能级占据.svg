@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 400" font-family="sans-serif" font-size="17" fill="currentColor">
+  <title>绝对零度下理想玻色子全部占据基态，理想费米子依次填充到费米能</title>
+    <defs>
+    <marker id="axis" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto" markerUnits="strokeWidth">
+      <path d="M0 0L8 4L0 8Z" fill="currentColor"/>
+    </marker>
+  </defs>
+  <text x="180" y="28" text-anchor="middle" font-weight="bold" fill="#168c87">理想玻色气体（T = 0）</text>
+  <text x="485" y="28" text-anchor="middle" font-weight="bold" fill="#ce7928">理想费米气体（T = 0）</text>
+  <g fill="none" stroke="currentColor" stroke-width="1.4">
+    <path d="M52 310V36" marker-end="url(#axis)"/>
+    <path d="M355 310V36" marker-end="url(#axis)"/>
+  </g>
+  <g stroke="currentColor" opacity=".55" stroke-width="1.2">
+    <path d="M72 280H292"/><path d="M72 250H292"/><path d="M72 220H292"/><path d="M72 190H292"/>
+    <path d="M72 160H292"/><path d="M72 130H292"/><path d="M72 100H292"/><path d="M72 70H292"/>
+    <path d="M375 280H600"/><path d="M375 250H600"/><path d="M375 220H600"/><path d="M375 190H600"/>
+    <path d="M375 160H600"/><path d="M375 130H600"/><path d="M375 100H600"/><path d="M375 70H600"/>
+  </g>
+  <rect x="375" y="130" width="225" height="180" fill="#ce7928" opacity=".07"/>
+  <path d="M355 130H612" fill="none" stroke="#ce7928" stroke-width="1.6" stroke-dasharray="6 4"/>
+  <text x="606" y="120" text-anchor="end" font-size="14" fill="#ce7928">E<tspan dy="4" font-size="11">F</tspan></text>
+  <!-- Bose circles on ground level -->
+  <g fill="#168c87">
+    <circle cx="92" cy="280" r="6"/><circle cx="108" cy="280" r="6"/><circle cx="124" cy="280" r="6"/>
+    <circle cx="140" cy="280" r="6"/><circle cx="156" cy="280" r="6"/><circle cx="172" cy="280" r="6"/>
+    <circle cx="188" cy="280" r="6"/><circle cx="204" cy="280" r="6"/><circle cx="220" cy="280" r="6"/>
+    <circle cx="236" cy="280" r="6"/><circle cx="252" cy="280" r="6"/><circle cx="268" cy="280" r="6"/>
+  </g>
+  <!-- Fermi circles two per level up to EF -->
+  <g fill="#ce7928">
+    <circle cx="455" cy="280" r="6"/><circle cx="480" cy="280" r="6"/>
+    <circle cx="455" cy="250" r="6"/><circle cx="480" cy="250" r="6"/>
+    <circle cx="455" cy="220" r="6"/><circle cx="480" cy="220" r="6"/>
+    <circle cx="455" cy="190" r="6"/><circle cx="480" cy="190" r="6"/>
+    <circle cx="455" cy="160" r="6"/><circle cx="480" cy="160" r="6"/>
+    <circle cx="455" cy="130" r="6"/><circle cx="480" cy="130" r="6"/>
+  </g>
+  <g font-size="14" fill="currentColor">
+    <text x="32" y="42" font-size="16">ε</text>
+    <text x="335" y="42" font-size="16">ε</text>
+    <text x="190" y="171" text-anchor="middle" font-size="15" fill="#168c87">全部占据零动量基态</text>
+    <text x="190" y="194" text-anchor="middle" font-size="14" fill="#168c87">N₀ = N</text>
+    <text x="505" y="213" text-anchor="middle" font-size="15" fill="#ce7928">费米海</text>
+  </g>
+  <text x="180" y="344" text-anchor="middle" font-size="15">U = 0，P = 0</text>
+  <text x="485" y="338" text-anchor="middle" font-size="14">U = 3NE<tspan dy="4" font-size="11">F</tspan><tspan dy="-4">/5</tspan></text>
+  <text x="485" y="362" text-anchor="middle" font-size="14">P = 2nE<tspan dy="4" font-size="11">F</tspan><tspan dy="-4">/5</tspan></text>
+  <text x="330" y="390" text-anchor="middle" font-size="12" opacity=".8">费米子一侧示意每个空间轨道有两个自旋态；基态能量取零</text>
+</svg>
