@@ -1,0 +1,28 @@
+{
+  "items": [
+    {
+      "type": "file",
+      "ctime": 1797446400000,
+      "path": "README.md",
+      "title": "项目主页"
+    },
+    {
+      "type": "file",
+      "ctime": 1797446400000,
+      "path": "01-量子统计物理/02-课程笔记/课程笔记索引.md",
+      "title": "课程笔记索引"
+    },
+    {
+      "type": "file",
+      "ctime": 1797446400000,
+      "path": "01-量子统计物理/量子统计物理索引.md",
+      "title": "量子统计物理索引"
+    },
+    {
+      "type": "folder",
+      "ctime": 1797446400000,
+      "path": "templates",
+      "title": "笔记模板"
+    }
+  ]
+}

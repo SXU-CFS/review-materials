@@ -1,0 +1,7 @@
+{
+  "showRibbon": false,
+  "enabledCssSnippets": [
+    "secret-callout"
+  ],
+  "theme": "system"
+}

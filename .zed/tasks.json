@@ -1,0 +1,14 @@
+[
+  {
+    "label": "校验笔记库",
+    "command": "python3",
+    "args": ["scripts/check_vault.py"],
+    "cwd": "$ZED_WORKTREE_ROOT"
+  },
+  {
+    "label": "检查 git diff 空白",
+    "command": "git",
+    "args": ["diff", "--check"],
+    "cwd": "$ZED_WORKTREE_ROOT"
+  }
+]
