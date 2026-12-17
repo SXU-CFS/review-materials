@@ -1,2 +1,8 @@
-/.obsidian/
+/.obsidian/*
+!/.obsidian/app.json
+!/.obsidian/appearance.json
+!/.obsidian/bookmarks.json
+!/.obsidian/core-plugins.json
+!/.obsidian/snippets/
+!/.obsidian/templates.json
 /.opencode/
