@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 380" font-family="sans-serif" font-size="17" fill="currentColor">
+  <title>生成函数相乘时，系数表格的反对角线之和给出新系数，示意两个幂级数的卷积</title>
+  <text x="330" y="26" text-anchor="middle">生成函数相乘：系数沿反对角线相加</text>
+  <text x="330" y="55" text-anchor="middle" font-size="14" opacity=".85">A(z) · B(z) 的每一项来自一对 (k, j)，总次数是 k + j</text>
+  <g>
+<text x="130" y="132" text-anchor="end" font-size="14">a<tspan dy="4" font-size="11">0</tspan></text>
+<rect x="150" y="100" width="68" height="52" fill="#168c87" opacity=".07"/>
+<rect x="150" y="100" width="68" height="52" fill="none" stroke="currentColor" stroke-opacity=".22" stroke-width="1"/>
+<text x="184.0" y="132" text-anchor="middle" font-size="13">a<tspan dy="4" font-size="10">0</tspan><tspan dy="-4">b</tspan><tspan dy="4" font-size="10">0</tspan></text>
+<rect x="218" y="100" width="68" height="52" fill="#ce7928" opacity=".06"/>
+<rect x="218" y="100" width="68" height="52" fill="none" stroke="currentColor" stroke-opacity=".22" stroke-width="1"/>
+<text x="252.0" y="132" text-anchor="middle" font-size="13">a<tspan dy="4" font-size="10">0</tspan><tspan dy="-4">b</tspan><tspan dy="4" font-size="10">1</tspan></text>
+<rect x="286" y="100" width="68" height="52" fill="#168c87" opacity=".18"/>
+<rect x="286" y="100" width="68" height="52" fill="none" stroke="#168c87" stroke-opacity="1" stroke-width="2"/>
+<text x="320.0" y="132" text-anchor="middle" font-size="13">a<tspan dy="4" font-size="10">0</tspan><tspan dy="-4">b</tspan><tspan dy="4" font-size="10">2</tspan></text>
+<rect x="354" y="100" width="68" height="52" fill="#ce7928" opacity=".06"/>
+<rect x="354" y="100" width="68" height="52" fill="none" stroke="currentColor" stroke-opacity=".22" stroke-width="1"/>
+<text x="388.0" y="132" text-anchor="middle" font-size="13">a<tspan dy="4" font-size="10">0</tspan><tspan dy="-4">b</tspan><tspan dy="4" font-size="10">3</tspan></text>
+<text x="130" y="184" text-anchor="end" font-size="14">a<tspan dy="4" font-size="11">1</tspan></text>
+<rect x="150" y="152" width="68" height="52" fill="#ce7928" opacity=".06"/>
+<rect x="150" y="152" width="68" height="52" fill="none" stroke="currentColor" stroke-opacity=".22" stroke-width="1"/>
+<text x="184.0" y="184" text-anchor="middle" font-size="13">a<tspan dy="4" font-size="10">1</tspan><tspan dy="-4">b</tspan><tspan dy="4" font-size="10">0</tspan></text>
+<rect x="218" y="152" width="68" height="52" fill="#168c87" opacity=".18"/>
+<rect x="218" y="152" width="68" height="52" fill="none" stroke="#168c87" stroke-opacity="1" stroke-width="2"/>
+<text x="252.0" y="184" text-anchor="middle" font-size="13">a<tspan dy="4" font-size="10">1</tspan><tspan dy="-4">b</tspan><tspan dy="4" font-size="10">1</tspan></text>
+<rect x="286" y="152" width="68" height="52" fill="#ce7928" opacity=".06"/>
+<rect x="286" y="152" width="68" height="52" fill="none" stroke="currentColor" stroke-opacity=".22" stroke-width="1"/>
+<text x="320.0" y="184" text-anchor="middle" font-size="13">a<tspan dy="4" font-size="10">1</tspan><tspan dy="-4">b</tspan><tspan dy="4" font-size="10">2</tspan></text>
+<rect x="354" y="152" width="68" height="52" fill="#168c87" opacity=".07"/>
+<rect x="354" y="152" width="68" height="52" fill="none" stroke="currentColor" stroke-opacity=".22" stroke-width="1"/>
+<text x="388.0" y="184" text-anchor="middle" font-size="13">a<tspan dy="4" font-size="10">1</tspan><tspan dy="-4">b</tspan><tspan dy="4" font-size="10">3</tspan></text>
+<text x="130" y="236" text-anchor="end" font-size="14">a<tspan dy="4" font-size="11">2</tspan></text>
+<rect x="150" y="204" width="68" height="52" fill="#168c87" opacity=".18"/>
+<rect x="150" y="204" width="68" height="52" fill="none" stroke="#168c87" stroke-opacity="1" stroke-width="2"/>
+<text x="184.0" y="236" text-anchor="middle" font-size="13">a<tspan dy="4" font-size="10">2</tspan><tspan dy="-4">b</tspan><tspan dy="4" font-size="10">0</tspan></text>
+<rect x="218" y="204" width="68" height="52" fill="#ce7928" opacity=".06"/>
+<rect x="218" y="204" width="68" height="52" fill="none" stroke="currentColor" stroke-opacity=".22" stroke-width="1"/>
+<text x="252.0" y="236" text-anchor="middle" font-size="13">a<tspan dy="4" font-size="10">2</tspan><tspan dy="-4">b</tspan><tspan dy="4" font-size="10">1</tspan></text>
+<rect x="286" y="204" width="68" height="52" fill="#168c87" opacity=".07"/>
+<rect x="286" y="204" width="68" height="52" fill="none" stroke="currentColor" stroke-opacity=".22" stroke-width="1"/>
+<text x="320.0" y="236" text-anchor="middle" font-size="13">a<tspan dy="4" font-size="10">2</tspan><tspan dy="-4">b</tspan><tspan dy="4" font-size="10">2</tspan></text>
+<rect x="354" y="204" width="68" height="52" fill="#ce7928" opacity=".06"/>
+<rect x="354" y="204" width="68" height="52" fill="none" stroke="currentColor" stroke-opacity=".22" stroke-width="1"/>
+<text x="388.0" y="236" text-anchor="middle" font-size="13">a<tspan dy="4" font-size="10">2</tspan><tspan dy="-4">b</tspan><tspan dy="4" font-size="10">3</tspan></text>
+<text x="130" y="288" text-anchor="end" font-size="14">a<tspan dy="4" font-size="11">3</tspan></text>
+<rect x="150" y="256" width="68" height="52" fill="#ce7928" opacity=".06"/>
+<rect x="150" y="256" width="68" height="52" fill="none" stroke="currentColor" stroke-opacity=".22" stroke-width="1"/>
+<text x="184.0" y="288" text-anchor="middle" font-size="13">a<tspan dy="4" font-size="10">3</tspan><tspan dy="-4">b</tspan><tspan dy="4" font-size="10">0</tspan></text>
+<rect x="218" y="256" width="68" height="52" fill="#168c87" opacity=".07"/>
+<rect x="218" y="256" width="68" height="52" fill="none" stroke="currentColor" stroke-opacity=".22" stroke-width="1"/>
+<text x="252.0" y="288" text-anchor="middle" font-size="13">a<tspan dy="4" font-size="10">3</tspan><tspan dy="-4">b</tspan><tspan dy="4" font-size="10">1</tspan></text>
+<rect x="286" y="256" width="68" height="52" fill="#ce7928" opacity=".06"/>
+<rect x="286" y="256" width="68" height="52" fill="none" stroke="currentColor" stroke-opacity=".22" stroke-width="1"/>
+<text x="320.0" y="288" text-anchor="middle" font-size="13">a<tspan dy="4" font-size="10">3</tspan><tspan dy="-4">b</tspan><tspan dy="4" font-size="10">2</tspan></text>
+<rect x="354" y="256" width="68" height="52" fill="#168c87" opacity=".07"/>
+<rect x="354" y="256" width="68" height="52" fill="none" stroke="currentColor" stroke-opacity=".22" stroke-width="1"/>
+<text x="388.0" y="288" text-anchor="middle" font-size="13">a<tspan dy="4" font-size="10">3</tspan><tspan dy="-4">b</tspan><tspan dy="4" font-size="10">3</tspan></text>
+<text x="184.0" y="86" text-anchor="middle" font-size="14">b<tspan dy="4" font-size="11">0</tspan></text>
+<text x="252.0" y="86" text-anchor="middle" font-size="14">b<tspan dy="4" font-size="11">1</tspan></text>
+<text x="320.0" y="86" text-anchor="middle" font-size="14">b<tspan dy="4" font-size="11">2</tspan></text>
+<text x="388.0" y="86" text-anchor="middle" font-size="14">b<tspan dy="4" font-size="11">3</tspan></text>
+  </g>
+  <text x="270" y="330" text-anchor="middle" font-size="14" fill="#168c87">高亮反对角线：k + j = 2，三项合成 c₂</text>
+  <g font-size="12.5">
+    <text x="454" y="112" font-size="15">对固定总次数 n：</text>
+    <text x="454" y="146">c₀ = a₀b₀</text>
+    <text x="454" y="178">c₁ = a₀b₁ + a₁b₀</text>
+    <text x="454" y="210">c₂ = a₀b₂ + a₁b₁ + a₂b₀</text>
+    <text x="454" y="242">c₃ = a₀b₃ + a₁b₂ + a₂b₁ + a₃b₀</text>
+    <text x="454" y="274">⋮</text>
+    <text x="454" y="308" font-size="13">一般式：c<tspan dy="4" font-size="10">n</tspan><tspan dy="-4"> = Σ</tspan><tspan dy="4" font-size="9">k=0..n</tspan><tspan dy="-4"> a</tspan><tspan dy="4" font-size="10">k</tspan><tspan dy="-4"> b</tspan><tspan dy="4" font-size="10">n−k</tspan></text>
+  </g>
+  <text x="330" y="360" text-anchor="middle" font-size="14" opacity=".85">乘积 = 卷积：两个独立选择的“大小”相加，就是一个新系数</text>
+</svg>

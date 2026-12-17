@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 360" font-family="sans-serif" font-size="17" fill="currentColor">
+  <title>泊松过程中阶乘来自事件时刻的排列：正方形中按时间先后排列的区域只占 1/2!，三个事件只占 1/3!</title>
+  <defs>
+    <marker id="axis2" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto" markerUnits="strokeWidth">
+      <path d="M0 0L8 4L0 8Z" fill="currentColor"/>
+    </marker>
+  </defs>
+  <text x="330" y="26" text-anchor="middle">n! 从哪来：事件时刻的排列秩序</text>
+  <polygon points="70,265 70,65 270,65" fill="#168c87" opacity=".14"/>
+  <polygon points="70,265 270,65 270,265" fill="#ce7928" opacity=".07"/>
+  <rect x="70" y="65" width="200" height="200" fill="none" stroke="currentColor" stroke-width="1.2" opacity=".35"/>
+  <path d="M70 265L270 65" stroke="currentColor" stroke-width="1.6" stroke-dasharray="5 5" opacity=".7" fill="none"/>
+  <g fill="none" stroke="currentColor" stroke-width="1.4">
+    <path d="M70 265H294" marker-end="url(#axis2)"/>
+    <path d="M70 265V42" marker-end="url(#axis2)"/>
+  </g>
+  <text x="302" y="270" font-size="15">s<tspan dy="4" font-size="11">1</tspan></text>
+  <text x="53" y="48" font-size="15">s<tspan dy="4" font-size="11">2</tspan></text>
+  <text x="274" y="286" font-size="13">t</text>
+  <text x="55" y="69" font-size="13">t</text>
+  <text x="92" y="118" font-size="16" fill="#168c87">s<tspan dy="4" font-size="12">1</tspan><tspan dy="-4"> &lt; s</tspan><tspan dy="4" font-size="12">2</tspan></text>
+  <text x="86" y="145" font-size="14" fill="#168c87">面积 = t² / 2!</text>
+  <text x="210" y="225" font-size="14" opacity=".6" text-anchor="middle">s<tspan dy="4" font-size="11">1</tspan><tspan dy="-4"> &gt; s</tspan><tspan dy="4" font-size="11">2</tspan></text>
+  <text x="170" y="316" text-anchor="middle" font-size="14" opacity=".85">整个正方形面积 t²，只有一半按时间排列</text>
+
+  <path d="M330 140H632" stroke="currentColor" stroke-width="1.4" fill="none" marker-end="url(#axis2)" opacity=".8"/>
+  <text x="330" y="162" font-size="13" text-anchor="middle">0</text>
+  <path d="M545 96V170" stroke="currentColor" stroke-width="1.3" stroke-dasharray="4 4" opacity=".65"/>
+  <text x="545" y="188" font-size="15" text-anchor="middle" fill="#ce7928">t</text>
+  <g fill="#168c87">
+    <circle cx="380" cy="140" r="5"/><circle cx="435" cy="140" r="5"/><circle cx="490" cy="140" r="5"/>
+  </g>
+  <g font-size="14" text-anchor="middle" fill="#168c87">
+    <text x="380" y="122">s<tspan dy="4" font-size="10">1</tspan></text>
+    <text x="435" y="122">s<tspan dy="4" font-size="10">2</tspan></text>
+    <text x="490" y="122">s<tspan dy="4" font-size="10">3</tspan></text>
+  </g>
+  <text x="330" y="225" font-size="14">3 个时刻有 3! = 6 种排列</text>
+  <text x="330" y="251" font-size="14">按时间排好只占 1/3!</text>
+  <text x="330" y="277" font-size="14" fill="#168c87">有序区域体积 = t³ / 3!</text>
+  <text x="330" y="303" font-size="14">再乘上无额外事件的衰减因子</text>
+  <text x="330" y="333" font-size="15" fill="#ce7928">f(t) = e<tspan dy="-6" font-size="11">−t</tspan><tspan dy="6"> t</tspan><tspan dy="-6" font-size="11">n</tspan><tspan dy="6"> / n!</tspan></text>
+</svg>
