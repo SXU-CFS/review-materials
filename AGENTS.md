@@ -80,4 +80,5 @@
 2. 检查 frontmatter、一级标题与文件名、双链、图片嵌入、图号/图注匹配、前后导航，确认目标存在且唯一，索引顺序与文件编号一致。
 3. 修改 SVG 后用 XML 解析器检查格式，例如 `python3 -c 'import sys, xml.etree.ElementTree as ET; ET.parse(sys.argv[1])' '图片路径.svg'`。能预览时检查缩放、文字遮挡、明暗主题、公式和折叠块渲染。
 4. 检查公式 `$$` 配对、表格管道符转义、Obsidian callout 语法和行尾空白。
-5. 查看 `git diff --check` 和 `git status --short`。新建的未跟踪文件不在普通 diff 里，需单独检查。交付时简述改动和实际完成的验证；需要提交时使用简洁的中文提交信息，并确认不包含 `.obsidian/`、`.opencode/`。
+5. 查看 `git diff --check` 和 `git status --short`。新建的未跟踪文件不在普通 diff 里，需单独检查。交付时简述改动和实际完成的验证。
+6. **提交前先询问用户**：每次完成工作后，默认不要直接提交代码；使用 OpenCode 的问题弹窗/选项功能询问用户是否提交（除非用户在当前任务中已明确要求直接提交）。用户选择提交后，再使用简洁的中文提交信息提交，并确认不包含 `.obsidian/`、`.opencode/`。
