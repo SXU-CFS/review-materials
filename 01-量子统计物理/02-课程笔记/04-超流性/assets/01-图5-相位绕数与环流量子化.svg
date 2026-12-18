@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 280" font-family="sans-serif" font-size="16" fill="currentColor">
+  <title>环流量子化示意：相位绕数 l 为 0、1、2 时，相位沿环路分别绕 0、2π、4π</title>
+  <defs>
+    <marker id="arrowO" markerWidth="7" markerHeight="7" refX="5" refY="3" orient="auto" markerUnits="strokeWidth">
+      <path d="M0 0L6 3L0 6Z" fill="#ce7928"/>
+    </marker>
+  </defs>
+  <text x="330" y="24" text-anchor="middle" font-size="17">环流量子化：相位绕数 l = 0, 1, 2</text>
+  <circle cx="110" cy="140" r="68" fill="none" stroke="#168c87" stroke-width="14" opacity=".2"/>
+  <circle cx="110" cy="140" r="68" fill="none" stroke="currentColor" stroke-width="1" opacity=".35"/>
+  <g transform="translate(178.0 140.0) rotate(0.0)"><circle r="9" fill="currentColor" fill-opacity=".05" stroke="currentColor" stroke-opacity=".35" stroke-width="1"/><path d="M-4 0H4" fill="none" stroke="#ce7928" stroke-width="2" marker-end="url(#arrowO)"/></g>
+  <g transform="translate(158.1 188.1) rotate(0.0)"><circle r="9" fill="currentColor" fill-opacity=".05" stroke="currentColor" stroke-opacity=".35" stroke-width="1"/><path d="M-4 0H4" fill="none" stroke="#ce7928" stroke-width="2" marker-end="url(#arrowO)"/></g>
+  <g transform="translate(110.0 208.0) rotate(0.0)"><circle r="9" fill="currentColor" fill-opacity=".05" stroke="currentColor" stroke-opacity=".35" stroke-width="1"/><path d="M-4 0H4" fill="none" stroke="#ce7928" stroke-width="2" marker-end="url(#arrowO)"/></g>
+  <g transform="translate(61.9 188.1) rotate(0.0)"><circle r="9" fill="currentColor" fill-opacity=".05" stroke="currentColor" stroke-opacity=".35" stroke-width="1"/><path d="M-4 0H4" fill="none" stroke="#ce7928" stroke-width="2" marker-end="url(#arrowO)"/></g>
+  <g transform="translate(42.0 140.0) rotate(0.0)"><circle r="9" fill="currentColor" fill-opacity=".05" stroke="currentColor" stroke-opacity=".35" stroke-width="1"/><path d="M-4 0H4" fill="none" stroke="#ce7928" stroke-width="2" marker-end="url(#arrowO)"/></g>
+  <g transform="translate(61.9 91.9) rotate(0.0)"><circle r="9" fill="currentColor" fill-opacity=".05" stroke="currentColor" stroke-opacity=".35" stroke-width="1"/><path d="M-4 0H4" fill="none" stroke="#ce7928" stroke-width="2" marker-end="url(#arrowO)"/></g>
+  <g transform="translate(110.0 72.0) rotate(0.0)"><circle r="9" fill="currentColor" fill-opacity=".05" stroke="currentColor" stroke-opacity=".35" stroke-width="1"/><path d="M-4 0H4" fill="none" stroke="#ce7928" stroke-width="2" marker-end="url(#arrowO)"/></g>
+  <g transform="translate(158.1 91.9) rotate(0.0)"><circle r="9" fill="currentColor" fill-opacity=".05" stroke="currentColor" stroke-opacity=".35" stroke-width="1"/><path d="M-4 0H4" fill="none" stroke="#ce7928" stroke-width="2" marker-end="url(#arrowO)"/></g>
+  <text x="110" y="136" text-anchor="middle" font-size="22" font-weight="bold">l = 0</text>
+  <text x="110" y="160" text-anchor="middle" font-size="13" fill="#168c87">Δθ = 0</text>
+  <text x="110" y="238" text-anchor="middle" font-size="14">静止状态</text>
+  <circle cx="330" cy="140" r="68" fill="none" stroke="#168c87" stroke-width="14" opacity=".2"/>
+  <circle cx="330" cy="140" r="68" fill="none" stroke="currentColor" stroke-width="1" opacity=".35"/>
+  <g transform="translate(398.0 140.0) rotate(0.0)"><circle r="9" fill="currentColor" fill-opacity=".05" stroke="currentColor" stroke-opacity=".35" stroke-width="1"/><path d="M-4 0H4" fill="none" stroke="#ce7928" stroke-width="2" marker-end="url(#arrowO)"/></g>
+  <g transform="translate(378.1 188.1) rotate(45.0)"><circle r="9" fill="currentColor" fill-opacity=".05" stroke="currentColor" stroke-opacity=".35" stroke-width="1"/><path d="M-4 0H4" fill="none" stroke="#ce7928" stroke-width="2" marker-end="url(#arrowO)"/></g>
+  <g transform="translate(330.0 208.0) rotate(90.0)"><circle r="9" fill="currentColor" fill-opacity=".05" stroke="currentColor" stroke-opacity=".35" stroke-width="1"/><path d="M-4 0H4" fill="none" stroke="#ce7928" stroke-width="2" marker-end="url(#arrowO)"/></g>
+  <g transform="translate(281.9 188.1) rotate(135.0)"><circle r="9" fill="currentColor" fill-opacity=".05" stroke="currentColor" stroke-opacity=".35" stroke-width="1"/><path d="M-4 0H4" fill="none" stroke="#ce7928" stroke-width="2" marker-end="url(#arrowO)"/></g>
+  <g transform="translate(262.0 140.0) rotate(180.0)"><circle r="9" fill="currentColor" fill-opacity=".05" stroke="currentColor" stroke-opacity=".35" stroke-width="1"/><path d="M-4 0H4" fill="none" stroke="#ce7928" stroke-width="2" marker-end="url(#arrowO)"/></g>
+  <g transform="translate(281.9 91.9) rotate(225.0)"><circle r="9" fill="currentColor" fill-opacity=".05" stroke="currentColor" stroke-opacity=".35" stroke-width="1"/><path d="M-4 0H4" fill="none" stroke="#ce7928" stroke-width="2" marker-end="url(#arrowO)"/></g>
+  <g transform="translate(330.0 72.0) rotate(270.0)"><circle r="9" fill="currentColor" fill-opacity=".05" stroke="currentColor" stroke-opacity=".35" stroke-width="1"/><path d="M-4 0H4" fill="none" stroke="#ce7928" stroke-width="2" marker-end="url(#arrowO)"/></g>
+  <g transform="translate(378.1 91.9) rotate(315.0)"><circle r="9" fill="currentColor" fill-opacity=".05" stroke="currentColor" stroke-opacity=".35" stroke-width="1"/><path d="M-4 0H4" fill="none" stroke="#ce7928" stroke-width="2" marker-end="url(#arrowO)"/></g>
+  <text x="330" y="136" text-anchor="middle" font-size="22" font-weight="bold">l = 1</text>
+  <text x="330" y="160" text-anchor="middle" font-size="13" fill="#168c87">Δθ = 2π</text>
+  <text x="330" y="238" text-anchor="middle" font-size="14">一个环量量子</text>
+  <circle cx="550" cy="140" r="68" fill="none" stroke="#168c87" stroke-width="14" opacity=".2"/>
+  <circle cx="550" cy="140" r="68" fill="none" stroke="currentColor" stroke-width="1" opacity=".35"/>
+  <g transform="translate(618.0 140.0) rotate(0.0)"><circle r="9" fill="currentColor" fill-opacity=".05" stroke="currentColor" stroke-opacity=".35" stroke-width="1"/><path d="M-4 0H4" fill="none" stroke="#ce7928" stroke-width="2" marker-end="url(#arrowO)"/></g>
+  <g transform="translate(598.1 188.1) rotate(90.0)"><circle r="9" fill="currentColor" fill-opacity=".05" stroke="currentColor" stroke-opacity=".35" stroke-width="1"/><path d="M-4 0H4" fill="none" stroke="#ce7928" stroke-width="2" marker-end="url(#arrowO)"/></g>
+  <g transform="translate(550.0 208.0) rotate(180.0)"><circle r="9" fill="currentColor" fill-opacity=".05" stroke="currentColor" stroke-opacity=".35" stroke-width="1"/><path d="M-4 0H4" fill="none" stroke="#ce7928" stroke-width="2" marker-end="url(#arrowO)"/></g>
+  <g transform="translate(501.9 188.1) rotate(270.0)"><circle r="9" fill="currentColor" fill-opacity=".05" stroke="currentColor" stroke-opacity=".35" stroke-width="1"/><path d="M-4 0H4" fill="none" stroke="#ce7928" stroke-width="2" marker-end="url(#arrowO)"/></g>
+  <g transform="translate(482.0 140.0) rotate(360.0)"><circle r="9" fill="currentColor" fill-opacity=".05" stroke="currentColor" stroke-opacity=".35" stroke-width="1"/><path d="M-4 0H4" fill="none" stroke="#ce7928" stroke-width="2" marker-end="url(#arrowO)"/></g>
+  <g transform="translate(501.9 91.9) rotate(450.0)"><circle r="9" fill="currentColor" fill-opacity=".05" stroke="currentColor" stroke-opacity=".35" stroke-width="1"/><path d="M-4 0H4" fill="none" stroke="#ce7928" stroke-width="2" marker-end="url(#arrowO)"/></g>
+  <g transform="translate(550.0 72.0) rotate(540.0)"><circle r="9" fill="currentColor" fill-opacity=".05" stroke="currentColor" stroke-opacity=".35" stroke-width="1"/><path d="M-4 0H4" fill="none" stroke="#ce7928" stroke-width="2" marker-end="url(#arrowO)"/></g>
+  <g transform="translate(598.1 91.9) rotate(630.0)"><circle r="9" fill="currentColor" fill-opacity=".05" stroke="currentColor" stroke-opacity=".35" stroke-width="1"/><path d="M-4 0H4" fill="none" stroke="#ce7928" stroke-width="2" marker-end="url(#arrowO)"/></g>
+  <text x="550" y="136" text-anchor="middle" font-size="22" font-weight="bold">l = 2</text>
+  <text x="550" y="160" text-anchor="middle" font-size="13" fill="#168c87">Δθ = 4π</text>
+  <text x="550" y="238" text-anchor="middle" font-size="14">两个环量量子</text>
+  <text x="330" y="268" text-anchor="middle" font-size="14">∮ v<tspan dy="3" font-size="10">s</tspan><tspan dy="-3"> · dl = l h/m</tspan></text>
+</svg>

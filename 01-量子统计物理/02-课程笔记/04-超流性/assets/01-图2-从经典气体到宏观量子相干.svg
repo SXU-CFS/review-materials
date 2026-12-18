@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 330" font-family="sans-serif" font-size="16" fill="currentColor">
+  <title>降温过程：高温经典气体、热波长与间距相当时的量子简并、低温下的宏观量子相干</title>
+  <defs>
+    <marker id="axis" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto" markerUnits="strokeWidth">
+      <path d="M0 0L8 4L0 8Z" fill="currentColor"/>
+    </marker>
+  </defs>
+  <text x="330" y="24" text-anchor="middle" font-size="17">降温：从经典小球到宏观量子相干</text>
+  <g font-size="13" text-anchor="middle">
+    <text x="115" y="46">高温：λ<tspan dy="3" font-size="10">T</tspan><tspan dy="-3"> ≪ d</tspan></text>
+    <text x="330" y="46">降温：λ<tspan dy="3" font-size="10">T</tspan><tspan dy="-3"> ∼ d</tspan></text>
+    <text x="545" y="46">低温：宏观量子相干</text>
+  </g>
+  <g fill="none" stroke="currentColor" stroke-width="1.2" opacity=".35">
+    <rect x="20" y="55" width="190" height="180" rx="8"/>
+    <rect x="235" y="55" width="190" height="180" rx="8"/>
+    <rect x="450" y="55" width="190" height="180" rx="8"/>
+  </g>
+  <g fill="#ce7928" opacity=".9">
+    <circle cx="50" cy="86" r="5"/><circle cx="92" cy="81" r="5"/><circle cx="136" cy="88" r="5"/><circle cx="177" cy="84" r="5"/>
+    <circle cx="60" cy="136" r="5"/><circle cx="103" cy="132" r="5"/><circle cx="148" cy="140" r="5"/><circle cx="183" cy="132" r="5"/>
+    <circle cx="48" cy="186" r="5"/><circle cx="92" cy="191" r="5"/><circle cx="136" cy="187" r="5"/><circle cx="178" cy="189" r="5"/>
+  </g>
+  <g fill="#168c87" fill-opacity=".12" stroke="#168c87" stroke-opacity=".35" stroke-width="1.2">
+    <circle cx="290" cy="95" r="34"/><circle cx="355" cy="100" r="34"/><circle cx="392" cy="150" r="34"/>
+    <circle cx="305" cy="177" r="34"/><circle cx="365" cy="195" r="34"/>
+  </g>
+  <g fill="#ce7928">
+    <circle cx="290" cy="95" r="4"/><circle cx="355" cy="100" r="4"/><circle cx="392" cy="150" r="4"/>
+    <circle cx="305" cy="177" r="4"/><circle cx="365" cy="195" r="4"/>
+  </g>
+  <rect x="450" y="55" width="190" height="180" rx="8" fill="#168c87" fill-opacity=".05"/>
+  <g fill="none" stroke="#168c87" stroke-width="2" opacity=".65">
+    <path d="M458 95 Q478 75 498 95 T538 95 T578 95 T618 95"/>
+    <path d="M458 130 Q478 110 498 130 T538 130 T578 130 T618 130"/>
+    <path d="M458 165 Q478 145 498 165 T538 165 T578 165 T618 165"/>
+    <path d="M458 200 Q478 180 498 200 T538 200 T578 200 T618 200"/>
+  </g>
+  <text x="545" y="224" text-anchor="middle" font-size="12" fill="#168c87">共享同一宏观相位</text>
+  <path d="M213 145H231" fill="none" stroke="currentColor" stroke-width="1.4" opacity=".6" marker-end="url(#axis)"/>
+  <path d="M428 145H446" fill="none" stroke="currentColor" stroke-width="1.4" opacity=".6" marker-end="url(#axis)"/>
+  <g text-anchor="middle" font-size="13">
+    <text x="115" y="258">波长小于间距</text>
+    <text x="115" y="278" font-size="12" opacity=".8">交换效应可忽略</text>
+    <text x="330" y="258">波函数开始重叠</text>
+    <text x="330" y="278" font-size="12" opacity=".8">交换效应变重要</text>
+    <text x="545" y="258">宏观数量粒子共享量子态</text>
+    <text x="545" y="278" font-size="12" opacity=".8">单粒子图像失效</text>
+  </g>
+  <text x="330" y="312" text-anchor="middle" font-size="13" fill="#168c87">理想气体判据：n λ<tspan dy="3" font-size="10">T</tspan><tspan dy="-3">³ ∼ ζ(3/2) ≈ 2.612</tspan></text>
+</svg>

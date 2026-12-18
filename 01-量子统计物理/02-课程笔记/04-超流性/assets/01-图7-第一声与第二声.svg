@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 300" font-family="sans-serif" font-size="16" fill="currentColor">
+  <title>第一声是同向密度波，第二声是正常组分与超流组分反向运动形成的温度波</title>
+  <defs>
+    <marker id="arrowS" markerWidth="7" markerHeight="7" refX="5" refY="3" orient="auto" markerUnits="strokeWidth">
+      <path d="M0 0L6 3L0 6Z" fill="#168c87"/>
+    </marker>
+    <marker id="arrowO" markerWidth="7" markerHeight="7" refX="5" refY="3" orient="auto" markerUnits="strokeWidth">
+      <path d="M0 0L6 3L0 6Z" fill="#ce7928"/>
+    </marker>
+  </defs>
+  <text x="330" y="24" text-anchor="middle" font-size="17">第一声与第二声：同向密度波 vs 反向温度波</text>
+  <g font-size="15" font-weight="bold">
+    <text x="18" y="76">第一声</text>
+    <text x="18" y="184">第二声</text>
+  </g>
+  <g font-size="12" opacity=".75">
+    <text x="18" y="96">密度/压强波</text>
+    <text x="18" y="204">温度/熵波</text>
+  </g>
+  <rect x="150" y="55" width="490" height="67" rx="8" fill="#168c87" fill-opacity=".04" stroke="currentColor" stroke-opacity=".3" stroke-width="1.2"/>
+  <text x="160" y="72" font-size="12" fill="#168c87">超流组分</text>
+  <text x="160" y="106" font-size="12" fill="#ce7928">正常组分</text>
+  <g fill="none" stroke="#168c87" stroke-width="2.4" marker-end="url(#arrowS)">
+    <path d="M240 68H285"/><path d="M310 68H355"/><path d="M380 68H425"/><path d="M450 68H495"/><path d="M520 68H565"/><path d="M590 68H625"/>
+  </g>
+  <g fill="none" stroke="#ce7928" stroke-width="2.4" marker-end="url(#arrowO)">
+    <path d="M240 102H285"/><path d="M310 102H355"/><path d="M380 102H425"/><path d="M450 102H495"/><path d="M520 102H565"/><path d="M590 102H625"/>
+  </g>
+  <rect x="150" y="163" width="490" height="67" rx="8" fill="#ce7928" fill-opacity=".04" stroke="currentColor" stroke-opacity=".3" stroke-width="1.2"/>
+  <text x="160" y="180" font-size="12" fill="#168c87">超流组分</text>
+  <text x="160" y="214" font-size="12" fill="#ce7928">正常组分</text>
+  <g fill="none" stroke="#168c87" stroke-width="2.4" marker-end="url(#arrowS)">
+    <path d="M240 176H285"/><path d="M310 176H355"/><path d="M380 176H425"/><path d="M450 176H495"/><path d="M520 176H565"/><path d="M590 176H625"/>
+  </g>
+  <g fill="none" stroke="#ce7928" stroke-width="2.4" marker-end="url(#arrowO)">
+    <path d="M625 210H590"/><path d="M565 210H520"/><path d="M495 210H450"/><path d="M425 210H380"/><path d="M355 210H310"/><path d="M285 210H240"/>
+  </g>
+  <text x="395" y="256" text-anchor="middle" font-size="13" fill="#334155">同向运动时总密度起伏；反向运动时总质量流近零，但温度/熵密度起伏传播。</text>
+  <text x="330" y="282" text-anchor="middle" font-size="12" opacity=".75">第二声：ρ<tspan dy="3" font-size="9">s</tspan><tspan dy="-3">v</tspan><tspan dy="3" font-size="9">s</tspan><tspan dy="-3"> + ρ</tspan><tspan dy="3" font-size="9">n</tspan><tspan dy="-3">v</tspan><tspan dy="3" font-size="9">n</tspan><tspan dy="-3"> ≈ 0（近似）</tspan></text>
+</svg>
