@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 350" font-family="sans-serif" font-size="16" fill="currentColor">
+  <title>零温填充：玻色子全部占据最低能态，费米子从低到高占据不同量子态</title>
+  <defs>
+    <marker id="axis" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto" markerUnits="strokeWidth">
+      <path d="M0 0L8 4L0 8Z" fill="currentColor"/>
+    </marker>
+  </defs>
+  <text x="330" y="25" text-anchor="middle" font-size="17">零温填充：玻色子挤在最低态，费米子逐级向上</text>
+  <rect x="20" y="42" width="300" height="245" rx="10" fill="currentColor" opacity=".03"/>
+  <rect x="20" y="42" width="300" height="245" rx="10" fill="none" stroke="currentColor" opacity=".25"/>
+  <rect x="340" y="42" width="300" height="245" rx="10" fill="currentColor" opacity=".03"/>
+  <rect x="340" y="42" width="300" height="245" rx="10" fill="none" stroke="currentColor" opacity=".25"/>
+  <g font-size="15" font-weight="bold" text-anchor="middle">
+    <text x="170" y="66" fill="#168c87">玻色子（T = 0）</text>
+    <text x="490" y="66" fill="#ce7928">费米子（T = 0）</text>
+  </g>
+  <g stroke="currentColor" stroke-width="1.5" opacity=".7" fill="none">
+    <path d="M45 270V78" marker-end="url(#axis)"/>
+    <path d="M365 270V78" marker-end="url(#axis)"/>
+  </g>
+  <text x="32" y="86" font-size="14" opacity=".8">E</text>
+  <text x="352" y="86" font-size="14" opacity=".8">E</text>
+  <g stroke="currentColor" stroke-width="1.5" opacity=".35">
+    <path d="M65 255H300 M65 226H300 M65 197H300 M65 168H300 M65 139H300 M65 110H300 M65 81H300"/>
+    <path d="M385 255H620 M385 226H620 M385 197H620 M385 168H620 M385 139H620 M385 110H620 M385 81H620"/>
+  </g>
+  <g fill="#168c87" stroke="#168c87" stroke-opacity=".8">
+    <circle cx="90" cy="255" r="9"/>
+    <circle cx="125" cy="255" r="9"/>
+    <circle cx="160" cy="255" r="9"/>
+    <circle cx="195" cy="255" r="9"/>
+    <circle cx="230" cy="255" r="9"/>
+    <circle cx="265" cy="255" r="9"/>
+  </g>
+  <path d="M380 110H630" stroke="#ce7928" stroke-width="1.8" stroke-dasharray="5 4"/>
+  <text x="630" y="103" text-anchor="end" font-size="13" fill="#ce7928">E<tspan dy="3" font-size="10">F</tspan></text>
+  <g fill="#ce7928" stroke="#ce7928" stroke-opacity=".8">
+    <circle cx="500" cy="255" r="9"/>
+    <circle cx="500" cy="226" r="9"/>
+    <circle cx="500" cy="197" r="9"/>
+    <circle cx="500" cy="168" r="9"/>
+    <circle cx="500" cy="139" r="9"/>
+    <circle cx="500" cy="110" r="9"/>
+  </g>
+  <g font-size="14" text-anchor="middle">
+    <text x="170" y="316" fill="#168c87">全部进入最低能态</text>
+    <text x="490" y="316" fill="#ce7928">从低到高依次填充</text>
+  </g>
+  <text x="330" y="340" text-anchor="middle" font-size="12" opacity=".75">每个能级只画一个量子态；费米子每个量子态最多占一个</text>
+</svg>

@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 280" font-family="sans-serif" font-size="16" fill="currentColor">
+  <title>从金属电子气到核物质和中子星：不同密度与质量尺度下的费米能标度</title>
+  <defs>
+    <marker id="axis" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto" markerUnits="strokeWidth">
+      <path d="M0 0L8 4L0 8Z" fill="currentColor"/>
+    </marker>
+  </defs>
+  <text x="330" y="27" text-anchor="middle" font-size="17">从金属到核物质：同一条费米统计，跨越多个能标</text>
+  <rect x="20" y="54" width="195" height="160" rx="10" fill="currentColor" opacity=".03"/>
+  <rect x="20" y="54" width="195" height="160" rx="10" fill="none" stroke="currentColor" opacity=".25"/>
+  <rect x="232" y="54" width="195" height="160" rx="10" fill="currentColor" opacity=".03"/>
+  <rect x="232" y="54" width="195" height="160" rx="10" fill="none" stroke="currentColor" opacity=".25"/>
+  <rect x="444" y="54" width="195" height="160" rx="10" fill="currentColor" opacity=".03"/>
+  <rect x="444" y="54" width="195" height="160" rx="10" fill="none" stroke="currentColor" opacity=".25"/>
+  <text x="117" y="82" text-anchor="middle" font-size="14" font-weight="bold" fill="#168c87">金属电子气</text>
+  <text x="330" y="82" text-anchor="middle" font-size="14" font-weight="bold" fill="#ce7928">对称核物质</text>
+  <text x="542" y="82" text-anchor="middle" font-size="14" font-weight="bold" fill="#168c87">白矮星 / 中子星</text>
+  <g font-size="13">
+    <text x="34" y="112">n ~ 10²⁹ m⁻³</text>
+    <text x="34" y="136">E<tspan dy="3" font-size="9">F</tspan><tspan dy="-3"> ~ 8 eV</tspan></text>
+    <text x="34" y="160">T<tspan dy="3" font-size="9">F</tspan><tspan dy="-3"> ~ 10⁵ K</tspan></text>
+    <text x="34" y="184" font-size="12" opacity=".8">电子气高度简并</text>
+  </g>
+  <g font-size="12">
+    <text x="246" y="108">n₀ ~ 0.16 fm⁻³</text>
+    <text x="246" y="128">n<tspan dy="3" font-size="9">p</tspan><tspan dy="-3"> = n</tspan><tspan dy="3" font-size="9">n</tspan><tspan dy="-3"> ~ 0.08 fm⁻³</tspan></text>
+    <text x="246" y="148">k<tspan dy="3" font-size="9">F</tspan><tspan dy="-3"> ~ 1.33 fm⁻¹</tspan></text>
+    <text x="246" y="168">E<tspan dy="3" font-size="9">F</tspan><tspan dy="-3"> ~ 37 MeV</tspan></text>
+    <text x="246" y="188">T<tspan dy="3" font-size="9">F</tspan><tspan dy="-3"> ~ 4×10¹¹ K</tspan></text>
+  </g>
+  <g font-size="12">
+    <text x="458" y="112">白矮星：电子 E<tspan dy="3" font-size="9">F</tspan><tspan dy="-3"> ~ MeV</tspan></text>
+    <text x="458" y="136">中子星：核子 E<tspan dy="3" font-size="9">F</tspan><tspan dy="-3"> ~ 10² MeV</tspan></text>
+    <text x="458" y="160">强相互作用不可忽略</text>
+    <text x="458" y="184" opacity=".8">费米气体只是起点</text>
+  </g>
+  <g stroke="#ce7928" stroke-width="1.8" fill="none" marker-end="url(#axis)">
+    <path d="M217 134H230"/>
+    <path d="M429 134H442"/>
+  </g>
+  <text x="330" y="242" text-anchor="middle" font-size="12" opacity=".78">电子与核子都是自旋 1/2 费米子；质量不同，对应的能标不同</text>
+  <text x="330" y="264" text-anchor="middle" font-size="12" opacity=".78">泡利阻塞与费米运动在核反应、核多体和高能核碰撞中都是基础概念</text>
+</svg>

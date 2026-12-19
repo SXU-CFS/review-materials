@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 350" font-family="sans-serif" font-size="16" fill="currentColor">
+  <title>低温费米分布与零温阶跃分布的区别：化学势以下失去的占据与以上增加的占据面积相等</title>
+  <defs>
+    <marker id="axis" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto" markerUnits="strokeWidth">
+      <path d="M0 0L8 4L0 8Z" fill="currentColor"/>
+    </marker>
+  </defs>
+  <text x="330" y="25" text-anchor="middle" font-size="17">低温费米分布：化学势附近失去和得到的占据</text>
+  <g font-size="12">
+    <path d="M390 49H412" stroke="#168c87" stroke-width="2.2" stroke-dasharray="6 4"/>
+    <text x="418" y="54">T = 0 阶跃</text>
+    <path d="M500 49H522" stroke="#ce7928" stroke-width="2.5"/>
+    <text x="528" y="54">有限温度</text>
+  </g>
+  <g stroke="currentColor" stroke-width="1.3" fill="none" opacity=".7">
+    <path d="M70 270V56" marker-end="url(#axis)"/>
+    <path d="M65 270H635" marker-end="url(#axis)"/>
+    <path d="M70 70H625 M70 170H625" stroke-dasharray="4 4" opacity=".5"/>
+  </g>
+  <path d="M70 70H330V170C322 145 310 125 290 110C250 82 180 74 70 72Z" fill="#ce7928" opacity=".18"/>
+  <path d="M330 170C338 195 350 215 370 230C410 258 480 268 620 270L330 270Z" fill="#168c87" opacity=".18"/>
+  <path d="M70 70H330V270H620" fill="none" stroke="#168c87" stroke-width="2.5" stroke-dasharray="7 5"/>
+  <path d="M70 72C180 74 250 82 290 110C310 125 322 145 330 170C338 195 350 215 370 230C410 258 480 268 620 270" fill="none" stroke="#ce7928" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M330 70V282" stroke="currentColor" stroke-width="1.3" stroke-dasharray="5 4" opacity=".6"/>
+  <circle cx="330" cy="170" r="4" fill="#ce7928"/>
+  <text x="180" y="105" text-anchor="middle" font-size="13" fill="#ce7928">μ 以下：占据减少</text>
+  <text x="475" y="215" text-anchor="middle" font-size="13" fill="#168c87">μ 以上：占据增加</text>
+  <g font-size="13" text-anchor="end" opacity=".8">
+    <text x="58" y="75">1</text>
+    <text x="58" y="175">0.5</text>
+    <text x="58" y="275">0</text>
+  </g>
+  <text x="30" y="60" font-size="14" opacity=".8">f(ε)</text>
+  <text x="330" y="296" text-anchor="middle" font-size="14" opacity=".8">μ</text>
+  <text x="628" y="294" font-size="14" opacity=".8">ε</text>
+  <text x="330" y="328" text-anchor="middle" font-size="12" opacity=".78">两块面积相等；只有权重随 ε 变化时才留下净修正</text>
+</svg>

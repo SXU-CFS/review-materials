@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 350" font-family="sans-serif" font-size="16" fill="currentColor">
+  <title>零温费米气体在动量空间形成费米球：球内每个动量态被占据，球面为费米面，每个动量态可容纳两个自旋态</title>
+  <defs>
+    <marker id="axis" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto" markerUnits="strokeWidth">
+      <path d="M0 0L8 4L0 8Z" fill="currentColor"/>
+    </marker>
+    <pattern id="fermiDots" width="20" height="20" patternUnits="userSpaceOnUse">
+      <circle cx="10" cy="10" r="2.6" fill="#168c87"/>
+    </pattern>
+    <clipPath id="fermiBall">
+      <circle cx="190" cy="180" r="110"/>
+    </clipPath>
+  </defs>
+  <text x="330" y="25" text-anchor="middle" font-size="17">费米球：零温下动量空间被占满的球</text>
+  <g stroke="currentColor" stroke-width="1.4" fill="none" opacity=".75">
+    <path d="M42 180H342" marker-end="url(#axis)"/>
+    <path d="M190 318V52" marker-end="url(#axis)"/>
+  </g>
+  <circle cx="190" cy="180" r="110" fill="#168c87" opacity=".08"/>
+  <circle cx="190" cy="180" r="110" fill="url(#fermiDots)" opacity=".75"/>
+  <circle cx="190" cy="180" r="110" fill="none" stroke="#168c87" stroke-width="2.5"/>
+  <path d="M190 180L268 102" stroke="#ce7928" stroke-width="2.5"/>
+  <text x="236" y="135" font-size="15" fill="#ce7928">p<tspan dy="3" font-size="11">F</tspan></text>
+  <path d="M296 98L272 110" stroke="#168c87" stroke-width="1.3" fill="none"/>
+  <text x="300" y="94" font-size="14" fill="#168c87">费米面</text>
+  <text x="338" y="202" font-size="14" opacity=".8">p<tspan dy="3" font-size="11">x</tspan></text>
+  <text x="202" y="60" font-size="14" opacity=".8">p<tspan dy="3" font-size="11">y</tspan></text>
+  <text x="190" y="326" text-anchor="middle" font-size="13" opacity=".78">球内：每个动量态被占满；球外：为空</text>
+  <rect x="390" y="58" width="248" height="205" rx="10" fill="currentColor" opacity=".03"/>
+  <rect x="390" y="58" width="248" height="205" rx="10" fill="none" stroke="currentColor" opacity=".25"/>
+  <text x="514" y="84" text-anchor="middle" font-size="14" font-weight="bold">一个动量态 p 的两个自旋态</text>
+  <circle cx="470" cy="126" r="18" fill="#168c87" opacity=".15" stroke="#168c87"/>
+  <circle cx="558" cy="126" r="18" fill="#168c87" opacity=".15" stroke="#168c87"/>
+  <text x="470" y="134" text-anchor="middle" font-size="21" fill="#168c87">↑</text>
+  <text x="558" y="134" text-anchor="middle" font-size="21" fill="#168c87">↓</text>
+  <path d="M452 151V162H576V151" fill="none" stroke="currentColor" opacity=".6"/>
+  <text x="514" y="182" text-anchor="middle" font-size="13">同一 p，自旋相反</text>
+  <text x="404" y="208" font-size="13">自旋 ↑、↓ 是两个不同量子态</text>
+  <text x="404" y="232" font-size="13">泡利原理允许两个粒子占据同一 p</text>
+  <text x="404" y="252" font-size="13" fill="#ce7928">自旋简并度 g = 2</text>
+</svg>

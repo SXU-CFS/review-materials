@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 350" font-family="sans-serif" font-size="16" fill="currentColor">
+  <title>白矮星的力学平衡：引力向内压缩，简并电子气压强向外支撑，恒星质量主要来自原子核</title>
+  <defs>
+    <marker id="gravity" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto" markerUnits="strokeWidth">
+      <path d="M0 0L8 4L0 8Z" fill="currentColor"/>
+    </marker>
+    <marker id="pressure" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto" markerUnits="strokeWidth">
+      <path d="M0 0L8 4L0 8Z" fill="#168c87"/>
+    </marker>
+  </defs>
+  <text x="330" y="25" text-anchor="middle" font-size="17">白矮星：原子核提供质量，简并电子气提供压强</text>
+  <circle cx="300" cy="175" r="92" fill="#168c87" opacity=".08" stroke="#168c87" stroke-width="2"/>
+  <g stroke="currentColor" stroke-width="2.5" fill="none" marker-end="url(#gravity)">
+    <path d="M300 45V118"/>
+    <path d="M300 305V232"/>
+    <path d="M170 175H223"/>
+    <path d="M430 175H377"/>
+  </g>
+  <g stroke="#168c87" stroke-width="2.5" fill="none" marker-end="url(#pressure)">
+    <path d="M245 140L205 100"/>
+    <path d="M355 140L395 100"/>
+    <path d="M245 210L205 250"/>
+    <path d="M355 210L395 250"/>
+  </g>
+  <text x="300" y="178" text-anchor="middle" font-size="18" font-weight="bold">白矮星</text>
+  <text x="300" y="203" text-anchor="middle" font-size="12">C/O 核 + 简并电子气</text>
+  <g font-size="14">
+    <path d="M455 100H490" stroke="currentColor" stroke-width="2.4" fill="none" marker-end="url(#gravity)"/>
+    <text x="500" y="105">引力向内</text>
+    <path d="M455 136H490" stroke="#168c87" stroke-width="2.4" fill="none" marker-end="url(#pressure)"/>
+    <text x="500" y="141" fill="#168c87">简并压向外</text>
+    <text x="455" y="190">质量：原子核</text>
+    <text x="455" y="216">压强：简并电子气</text>
+    <text x="455" y="244" fill="#ce7928">电子高度简并：T ≪ T<tspan dy="3" font-size="10">F</tspan></text>
+  </g>
+  <text x="330" y="336" text-anchor="middle" font-size="12" opacity=".78">即使温度降到零，简并压仍然存在，并不会随热运动消失</text>
+</svg>

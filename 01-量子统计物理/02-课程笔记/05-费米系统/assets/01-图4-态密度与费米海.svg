@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 350" font-family="sans-serif" font-size="16" fill="currentColor">
+  <title>态密度：三维非相对论自由粒子的 D(ε) 正比于根号 ε，零温下只有能量不超过费米能的态被占据</title>
+  <defs>
+    <marker id="axis" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto" markerUnits="strokeWidth">
+      <path d="M0 0L8 4L0 8Z" fill="currentColor"/>
+    </marker>
+  </defs>
+  <text x="330" y="25" text-anchor="middle" font-size="17">态密度：能量越高，同样能量间隔里的座位越多</text>
+  <g stroke="currentColor" stroke-width="1.3" fill="none" opacity=".7">
+    <path d="M40 190H302" marker-end="url(#axis)"/>
+    <path d="M155 302V68" marker-end="url(#axis)"/>
+  </g>
+  <g fill="none" stroke="currentColor" opacity=".28" stroke-width="1.4">
+    <circle cx="155" cy="190" r="55"/>
+    <circle cx="155" cy="190" r="115"/>
+  </g>
+  <circle cx="155" cy="190" r="100" fill="none" stroke="#ce7928" stroke-width="20" opacity=".18"/>
+  <circle cx="155" cy="190" r="90" fill="none" stroke="#ce7928" stroke-width="1.2" stroke-dasharray="4 4" opacity=".7"/>
+  <circle cx="155" cy="190" r="110" fill="none" stroke="#ce7928" stroke-width="1.2" stroke-dasharray="4 4" opacity=".7"/>
+  <path d="M155 190L226 119" stroke="#ce7928" stroke-width="2"/>
+  <text x="228" y="108" font-size="14" fill="#ce7928">p</text>
+  <text x="232" y="142" font-size="12" fill="#ce7928">dp</text>
+  <text x="270" y="202" font-size="14" opacity=".8">p<tspan dy="3" font-size="11">x</tspan></text>
+  <text x="166" y="70" font-size="14" opacity=".8">p<tspan dy="3" font-size="11">y</tspan></text>
+  <text x="155" y="330" text-anchor="middle" font-size="12" opacity=".78">球壳体积 4πp² dp：相同 dp，外层包含更多量子态</text>
+  <g stroke="currentColor" stroke-width="1.3" fill="none" opacity=".7">
+    <path d="M350 275H638" marker-end="url(#axis)"/>
+    <path d="M350 275V60" marker-end="url(#axis)"/>
+  </g>
+  <path d="M350 275L370 226L395 201L425 180L460 160L500 141L520 132L520 275Z" fill="#168c87" opacity=".16"/>
+  <path d="M350 275L370 226L395 201L425 180L460 160L500 141L545 122L595 104L620 95" fill="none" stroke="#168c87" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M520 132V275" stroke="#ce7928" stroke-width="1.5" stroke-dasharray="5 4"/>
+  <text x="520" y="292" text-anchor="middle" font-size="14" fill="#ce7928">E<tspan dy="3" font-size="10">F</tspan></text>
+  <text x="555" y="150" font-size="14" fill="#168c87">D(ε) ∝ √ε</text>
+  <text x="350" y="54" font-size="13" opacity=".8">D(ε)</text>
+  <text x="632" y="294" font-size="14" opacity=".8">ε</text>
+  <text x="492" y="326" text-anchor="middle" font-size="12" opacity=".78">阴影：零温下被占据的态（ε ≤ E<tspan dy="3" font-size="9">F</tspan><tspan dy="-3">）</tspan></text>
+</svg>

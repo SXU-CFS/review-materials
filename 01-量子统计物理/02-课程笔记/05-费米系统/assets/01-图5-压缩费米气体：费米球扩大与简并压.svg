@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 360" font-family="sans-serif" font-size="16" fill="currentColor">
+  <title>压缩零温费米气体：实空间体积减小，动量空间费米球半径增大，平均动能和简并压升高</title>
+  <defs>
+    <marker id="axis" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto" markerUnits="strokeWidth">
+      <path d="M0 0L8 4L0 8Z" fill="currentColor"/>
+    </marker>
+    <marker id="orange" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto" markerUnits="strokeWidth">
+      <path d="M0 0L8 4L0 8Z" fill="#ce7928"/>
+    </marker>
+  </defs>
+  <text x="330" y="25" text-anchor="middle" font-size="17">压缩费米气体：实空间变小，动量空间费米球变大</text>
+  <text x="150" y="52" text-anchor="middle" font-size="15" font-weight="bold">实空间</text>
+  <text x="480" y="52" text-anchor="middle" font-size="15" font-weight="bold">动量空间</text>
+  <rect x="50" y="70" width="170" height="100" rx="6" fill="#168c87" opacity=".06" stroke="#168c87"/>
+  <g fill="#168c87">
+    <circle cx="75" cy="90" r="4"/><circle cx="115" cy="90" r="4"/><circle cx="155" cy="90" r="4"/><circle cx="195" cy="90" r="4"/>
+    <circle cx="75" cy="120" r="4"/><circle cx="115" cy="120" r="4"/><circle cx="155" cy="120" r="4"/><circle cx="195" cy="120" r="4"/>
+    <circle cx="75" cy="150" r="4"/><circle cx="115" cy="150" r="4"/><circle cx="155" cy="150" r="4"/><circle cx="195" cy="150" r="4"/>
+  </g>
+  <text x="135" y="190" text-anchor="middle" font-size="13">体积 V</text>
+  <path d="M135 200V224" stroke="#ce7928" stroke-width="2" marker-end="url(#orange)"/>
+  <text x="156" y="218" font-size="13" fill="#ce7928">压缩</text>
+  <rect x="95" y="236" width="80" height="50" rx="5" fill="#ce7928" opacity=".07" stroke="#ce7928"/>
+  <g fill="#ce7928">
+    <circle cx="108" cy="248" r="3.2"/><circle cx="128" cy="248" r="3.2"/><circle cx="148" cy="248" r="3.2"/><circle cx="164" cy="248" r="3.2"/>
+    <circle cx="108" cy="261" r="3.2"/><circle cx="128" cy="261" r="3.2"/><circle cx="148" cy="261" r="3.2"/><circle cx="164" cy="261" r="3.2"/>
+    <circle cx="108" cy="274" r="3.2"/><circle cx="128" cy="274" r="3.2"/><circle cx="148" cy="274" r="3.2"/><circle cx="164" cy="274" r="3.2"/>
+  </g>
+  <text x="135" y="302" text-anchor="middle" font-size="13">体积 V/8</text>
+  <circle cx="480" cy="115" r="40" fill="#168c87" opacity=".10" stroke="#168c87" stroke-width="2"/>
+  <path d="M480 115L508 87" stroke="#168c87" stroke-width="2"/>
+  <text x="505" y="76" font-size="13" fill="#168c87">p<tspan dy="3" font-size="10">F</tspan></text>
+  <text x="480" y="170" text-anchor="middle" font-size="13" fill="#ce7928">p<tspan dy="3" font-size="10">F</tspan><tspan dy="-3"> → 2p</tspan><tspan dy="3" font-size="10">F</tspan></text>
+  <circle cx="480" cy="250" r="72" fill="#ce7928" opacity=".08" stroke="#ce7928" stroke-width="2.5"/>
+  <path d="M480 250L531 199" stroke="#ce7928" stroke-width="2"/>
+  <text x="521" y="188" font-size="13" fill="#ce7928">2p<tspan dy="3" font-size="10">F</tspan></text>
+  <text x="330" y="348" text-anchor="middle" font-size="12" opacity=".78">同一粒子数：V 减小 → 费米球扩大 → 平均动能与简并压升高</text>
+</svg>
